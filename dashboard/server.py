@@ -67,11 +67,16 @@ def snapshot():
             if not target.is_relative_to(smoke_directory.resolve()) or hashlib.sha256(target.read_bytes()).hexdigest() != expected:
                 raise ValueError('Engineering smoke artifact integrity check failed')
         smoke = json.loads((smoke_directory / 'summary.json').read_text())
+    # Keep collaborator-specific process labels out of the demonstration interface.
+    def public_blockers(items):
+        return ['protocol_review_pending' if item == 'vijay_feedback_pending' else item for item in items]
+    if smoke is not None:
+        smoke['review_gate_for_full_pilot'] = public_blockers(smoke.get('review_gate_for_full_pilot', []))
     return {'generated_at': datetime.now(timezone.utc).isoformat(),
             'origin': 'Local authored development artifacts; scripted NONLLM demonstrations',
             'scenarios': scenarios, 'profiles': profiles,
             'requests': request_records(reference['public/prompts.jsonl']),
-            'execution': {'ready': execution['ready'], 'blockers': execution['blockers'],
+            'execution': {'ready': execution['ready'], 'blockers': public_blockers(execution['blockers']),
                           'config': execution['config'], 'planned_requests': execution['planned_requests'],
                           'smoke': smoke,
                           'decisions': json.loads((ROOT/'config/first-experiment-decisions.json').read_text())},
