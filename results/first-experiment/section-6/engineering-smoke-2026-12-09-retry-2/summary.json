@@ -1,0 +1,71 @@
+{
+  "attempted_requests": 3,
+  "conditions": {
+    "full_history": {
+      "complete_run_accuracy": {
+        "all_correct": null,
+        "citations_correct": null,
+        "scope_correct": null,
+        "status_correct": null
+      },
+      "coverage": {
+        "invalid": 0,
+        "missing": 11,
+        "valid": 1
+      }
+    },
+    "rereading": {
+      "complete_run_accuracy": {
+        "all_correct": null,
+        "citations_correct": null,
+        "scope_correct": null,
+        "status_correct": null
+      },
+      "coverage": {
+        "invalid": 0,
+        "missing": 11,
+        "valid": 1
+      }
+    },
+    "support_checking": {
+      "complete_run_accuracy": {
+        "all_correct": null,
+        "citations_correct": null,
+        "scope_correct": null,
+        "status_correct": null
+      },
+      "coverage": {
+        "invalid": 0,
+        "missing": 11,
+        "valid": 1
+      }
+    }
+  },
+  "declared_cost_from_observed_usage_usd": 0.0014612000000000002,
+  "engineering_success": true,
+  "interpretation": "Engineering only; cannot establish a research finding.",
+  "origin": "live_provider",
+  "planned_requests": 3,
+  "purpose": "smoke",
+  "reservation_used_usd": 0.0078996,
+  "review_gate_for_full_pilot": [
+    "independent_case_review_pending",
+    "vijay_feedback_pending",
+    "reviewed_input_or_config_hash_missing"
+  ],
+  "source_sha256": {
+    "eval/build_first_experiment_pairs.py": "3924ddced8229ab165e7333fcd77a30bc4d8736265ce36dd30daf766d64905b1",
+    "eval/collect_first_experiment.py": "be2013f4f73a7991868ea0766a3b06f0682d883ad87b7d8ce36b33d014975e62",
+    "eval/compare_first_experiment.py": "04d32c69362749c0d43d4edde5821cf3f440220c848f4d3cea22c9fbebf624f1",
+    "eval/correction_scope_demo.py": "97770904a6c0ce344771ab59d5f6e9354592358beb0353cc63b82f41cedb734c",
+    "eval/fixtures/correction_scope_cases.json": "b5b88b72850119eb65b6fb91bfdcf27cf93756d1dc4c1b97b6b79d4cd65b3b53",
+    "eval/replay_first_experiment.py": "9096bc224e8cffdd2983aa2719e1f41a3f376a924ae93d3540123898fa55fbb9"
+  },
+  "stop_reason": "complete",
+  "tokens": {
+    "input": 1481,
+    "output": 543
+  },
+  "usage_complete": true,
+  "valid_responses": 3
+}

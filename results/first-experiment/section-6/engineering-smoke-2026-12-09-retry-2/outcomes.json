@@ -1,0 +1,89 @@
+[
+  {
+    "attempt": 1,
+    "condition_id": "full_history",
+    "declared_usage_cost_usd": 0.00046760000000000004,
+    "finish_reason": "stop",
+    "http_status": 200,
+    "latency_seconds": 3.893582833,
+    "outcome": "valid",
+    "packet_id": "packet-405e29a31581b471",
+    "payload_sha256": "103ce6f80a22329d0897ac11a466224e77b90f19a3d30bdbce0b9345251531f7",
+    "provider_response_model": "gpt-4.1-mini-2025-04-14",
+    "request_sha256": "e2e44ebe9cc52a8e049e004c2cf673996096ea15a0fdb5b05de367af0dba5b83",
+    "timestamp": "2026-12-09T05:44:43.695759+00:00",
+    "usage": {
+      "completion_tokens": 177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 638
+    }
+  },
+  {
+    "attempt": 2,
+    "condition_id": "support_checking",
+    "declared_usage_cost_usd": 0.0005172,
+    "finish_reason": "stop",
+    "http_status": 200,
+    "latency_seconds": 3.481316292,
+    "outcome": "valid",
+    "packet_id": "packet-405e29a31581b471",
+    "payload_sha256": "c7fd69010a2681e9ea5871e275a2d20eb6efa0aeb3efdcbf17e960b38963211c",
+    "provider_response_model": "gpt-4.1-mini-2025-04-14",
+    "request_sha256": "17425dbe3141da381723e5994aea72a6cea37cd4232b7fbe8705c9b4929b4dc7",
+    "timestamp": "2026-12-09T05:44:47.590308+00:00",
+    "usage": {
+      "completion_tokens": 189,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 537,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 726
+    }
+  },
+  {
+    "attempt": 3,
+    "condition_id": "rereading",
+    "declared_usage_cost_usd": 0.0004764,
+    "finish_reason": "stop",
+    "http_status": 200,
+    "latency_seconds": 3.3550727499999997,
+    "outcome": "valid",
+    "packet_id": "packet-405e29a31581b471",
+    "payload_sha256": "7bc58e010991ce28b9b69c38649f322e991c5497dc238a49c50696d17d67d000",
+    "provider_response_model": "gpt-4.1-mini-2025-04-14",
+    "request_sha256": "4af5b07cd15d8f7e4f900f5d47d4be41bf4e9847ed946f90ae0e7ec64833f665",
+    "timestamp": "2026-12-09T05:44:51.072316+00:00",
+    "usage": {
+      "completion_tokens": 177,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 660
+    }
+  }
+]

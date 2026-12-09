@@ -58,7 +58,7 @@ def snapshot():
     readme = (ROOT / 'results/first-experiment/README.md').read_text()
     tests = re.search(r'These (\d+) checks', readme)
     execution = collection_plan('pilot')
-    smoke_directory = ROOT / 'results/first-experiment/section-6/engineering-smoke-2026-12-09'
+    smoke_directory = ROOT / 'results/first-experiment/section-6/engineering-smoke-2026-12-09-retry-2'
     smoke = None
     if (smoke_directory / 'summary.json').exists():
         hashes = json.loads((smoke_directory / 'artifact-hashes.json').read_text())

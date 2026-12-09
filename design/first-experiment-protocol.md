@@ -145,3 +145,13 @@ python3 eval/collect_first_experiment.py run --purpose smoke --allow-network \
 The second command deliberately reports the outstanding scientific review
 blockers. An environment API key is needed for collection; never paste one into
 the dashboard, manuscript or a checked-in configuration.
+
+## Access restored: successful engineering smoke
+
+A user-requested recheck on December 9 completed all three planned requests in
+`engineering-smoke-2026-12-09-retry-2/`: three valid responses, matching model
+identity, complete usage and private grading. Usage was 1,481 input and 543 output
+tokens; declared cost from usage is $0.0014612, not an invoice. Earlier failures
+remain preserved. This verifies integration only; the full pilot remains gated
+by independent case review and Vijay’s feedback. Full-study accuracy stays null
+because this smoke covers only one packet per condition.
