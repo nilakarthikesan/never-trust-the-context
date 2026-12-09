@@ -1,0 +1,298 @@
+{
+  "artifact_kind": "scripted NONLLM measurement validation",
+  "conditions": {
+    "full_history": {
+      "complete": false,
+      "coverage": {
+        "invalid": 0,
+        "missing": 12,
+        "valid": 0
+      },
+      "metrics": {
+        "citations_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "history_preserved_jointly": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 12,
+          "rate": null,
+          "unassessed": 12
+        },
+        "history_status_rejected": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 12,
+          "rate": null,
+          "unassessed": 12
+        },
+        "joint_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "scope_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "status_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "unknown_citation_claims": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "unsupported_positive_judgments": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 5,
+          "rate": null,
+          "unassessed": 5
+        },
+        "valid_current_claim_rejected": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 19,
+          "rate": null,
+          "unassessed": 19
+        }
+      },
+      "transition_counts": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "regressed": 0,
+        "repaired": 0,
+        "unassessed": 18
+      }
+    },
+    "rereading": {
+      "complete": false,
+      "coverage": {
+        "invalid": 0,
+        "missing": 12,
+        "valid": 0
+      },
+      "metrics": {
+        "citations_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "history_preserved_jointly": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 12,
+          "rate": null,
+          "unassessed": 12
+        },
+        "history_status_rejected": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 12,
+          "rate": null,
+          "unassessed": 12
+        },
+        "joint_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "scope_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "status_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "unknown_citation_claims": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "unsupported_positive_judgments": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 5,
+          "rate": null,
+          "unassessed": 5
+        },
+        "valid_current_claim_rejected": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 19,
+          "rate": null,
+          "unassessed": 19
+        }
+      },
+      "transition_counts": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "regressed": 0,
+        "repaired": 0,
+        "unassessed": 18
+      }
+    },
+    "support_checking": {
+      "complete": false,
+      "coverage": {
+        "invalid": 0,
+        "missing": 12,
+        "valid": 0
+      },
+      "metrics": {
+        "citations_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "history_preserved_jointly": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 12,
+          "rate": null,
+          "unassessed": 12
+        },
+        "history_status_rejected": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 12,
+          "rate": null,
+          "unassessed": 12
+        },
+        "joint_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "scope_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "status_correct": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "unknown_citation_claims": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": null,
+          "unassessed": 36
+        },
+        "unsupported_positive_judgments": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 5,
+          "rate": null,
+          "unassessed": 5
+        },
+        "valid_current_claim_rejected": {
+          "assessable": 0,
+          "count": 0,
+          "expected_opportunities": 19,
+          "rate": null,
+          "unassessed": 19
+        }
+      },
+      "transition_counts": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "regressed": 0,
+        "repaired": 0,
+        "unassessed": 18
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "complete": false,
+      "joint_accuracy_difference_right_minus_left": null,
+      "left": "full_history",
+      "matched_claim_counts": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "improved": 0,
+        "regressed": 0,
+        "unassessed": 36
+      },
+      "right": "rereading"
+    },
+    {
+      "complete": false,
+      "joint_accuracy_difference_right_minus_left": null,
+      "left": "rereading",
+      "matched_claim_counts": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "improved": 0,
+        "regressed": 0,
+        "unassessed": 36
+      },
+      "right": "support_checking"
+    },
+    {
+      "complete": false,
+      "joint_accuracy_difference_right_minus_left": null,
+      "left": "full_history",
+      "matched_claim_counts": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "improved": 0,
+        "regressed": 0,
+        "unassessed": 36
+      },
+      "right": "support_checking"
+    }
+  ],
+  "decision_outcomes": {
+    "status": "not_measured",
+    "unnecessary_rejections": null,
+    "unsupported_approvals": null,
+    "verification_calls": null
+  },
+  "origin": "scripted:empty",
+  "uncertainty": {
+    "intervals": null,
+    "p_values": null,
+    "reason": "Six related authored situations around one proposition are not independent task clusters."
+  }
+}

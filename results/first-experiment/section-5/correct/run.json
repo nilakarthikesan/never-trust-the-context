@@ -1,0 +1,16 @@
+{
+  "analysis_source_sha256": "4d39c29e4fafbbfe14444ec2ebf988c6c17fac7f8db656b60258ce8f507bf038",
+  "artifact_kind": "scripted NONLLM measurement validation",
+  "input_file_sha256": {
+    "inputs/prompts.jsonl": "0065a134cc05599d8d3b193a2aaa7be5c18501160a091ab770e5a1cdf0cfa552",
+    "private/comparison.json": "b2b2f5b028b32d38a3ec24ed84f36aeb6a1687ab30ea13fb3662969422418bdb",
+    "private/manifest.json": "6051d89bfa5678f626c17fc0e5d31dc2cc24e798725ed8321c8c45834e1d5e65",
+    "requests.jsonl": "755b803e37f38c790854900c90406d351a0d57777c1697d18614219ef44e214d",
+    "responses.jsonl": "a7c8668cb652a2ea10a96488d4ddea66691fbb7c7e7ee905ba57470113403049"
+  },
+  "output_file_sha256": {
+    "private/analysis.json": "f94c206546818a10dd3f8242bec422f0592fa2458472fcb1bdae32aadd137888",
+    "summary.json": "367335c2f17e905ac13c1bb92dcb6c986641f5d966c7f2d9be0a63b1ff1dd8a2"
+  },
+  "source_run_sha256": "9e5e58cfb737dd660ba8503706f8938ea12f347a889dda2d68a8d929a9c28317"
+}

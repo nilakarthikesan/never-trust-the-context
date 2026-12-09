@@ -1,0 +1,58 @@
+{
+  "artifact_kind": "scripted NONLLM comparison; no empirical method effect",
+  "configuration": {
+    "calls_per_packet_per_condition": 1,
+    "provider_contacted": false,
+    "response_fields": [
+      "claim_id",
+      "scope",
+      "status",
+      "supporting_records",
+      "opposing_records"
+    ],
+    "shared_decoding": null,
+    "shared_max_output_tokens": null,
+    "shared_model_snapshot": null,
+    "status": "offline requests only; model and common budgets must be fixed in Section 6"
+  },
+  "contrasts": [
+    {
+      "complete": false,
+      "joint_accuracy_difference_right_minus_left": null,
+      "left": "full_history",
+      "matched_valid_packets": 0,
+      "right": "rereading"
+    },
+    {
+      "complete": false,
+      "joint_accuracy_difference_right_minus_left": null,
+      "left": "rereading",
+      "matched_valid_packets": 0,
+      "right": "support_checking"
+    },
+    {
+      "complete": false,
+      "joint_accuracy_difference_right_minus_left": null,
+      "left": "full_history",
+      "matched_valid_packets": 0,
+      "right": "support_checking"
+    }
+  ],
+  "file_sha256": {
+    "inputs/prompts.jsonl": "0065a134cc05599d8d3b193a2aaa7be5c18501160a091ab770e5a1cdf0cfa552",
+    "private/comparison.json": "b81514db0696a5c085b5ba2ac72f34316b957a44f0d341acb8a6f4bc7704c679",
+    "private/manifest.json": "6051d89bfa5678f626c17fc0e5d31dc2cc24e798725ed8321c8c45834e1d5e65",
+    "requests.jsonl": "755b803e37f38c790854900c90406d351a0d57777c1697d18614219ef44e214d",
+    "responses.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "origin": "scripted:empty",
+  "provider_cost_usd": 0,
+  "source_sha256": {
+    "eval/build_first_experiment_pairs.py": "3924ddced8229ab165e7333fcd77a30bc4d8736265ce36dd30daf766d64905b1",
+    "eval/compare_first_experiment.py": "04d32c69362749c0d43d4edde5821cf3f440220c848f4d3cea22c9fbebf624f1",
+    "eval/correction_scope_demo.py": "97770904a6c0ce344771ab59d5f6e9354592358beb0353cc63b82f41cedb734c",
+    "eval/fixtures/correction_scope_cases.json": "b5b88b72850119eb65b6fb91bfdcf27cf93756d1dc4c1b97b6b79d4cd65b3b53",
+    "eval/replay_first_experiment.py": "9096bc224e8cffdd2983aa2719e1f41a3f376a924ae93d3540123898fa55fbb9"
+  },
+  "usage": null
+}

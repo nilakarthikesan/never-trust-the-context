@@ -1,0 +1,15 @@
+{
+  "calls_per_packet_per_condition": 1,
+  "provider_contacted": false,
+  "response_fields": [
+    "claim_id",
+    "scope",
+    "status",
+    "supporting_records",
+    "opposing_records"
+  ],
+  "shared_decoding": null,
+  "shared_max_output_tokens": null,
+  "shared_model_snapshot": null,
+  "status": "offline requests only; model and common budgets must be fixed in Section 6"
+}

@@ -1,0 +1,212 @@
+{
+  "correct": {
+    "contrasts": [
+      {
+        "complete": true,
+        "joint_accuracy_difference_right_minus_left": 0.0,
+        "left": "full_history",
+        "matched_valid_packets": 12,
+        "right": "rereading"
+      },
+      {
+        "complete": true,
+        "joint_accuracy_difference_right_minus_left": 0.0,
+        "left": "rereading",
+        "matched_valid_packets": 12,
+        "right": "support_checking"
+      },
+      {
+        "complete": true,
+        "joint_accuracy_difference_right_minus_left": 0.0,
+        "left": "full_history",
+        "matched_valid_packets": 12,
+        "right": "support_checking"
+      }
+    ],
+    "coverage": {
+      "full_history": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      },
+      "rereading": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      },
+      "support_checking": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      }
+    }
+  },
+  "empty": {
+    "contrasts": [
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "full_history",
+        "matched_valid_packets": 0,
+        "right": "rereading"
+      },
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "rereading",
+        "matched_valid_packets": 0,
+        "right": "support_checking"
+      },
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "full_history",
+        "matched_valid_packets": 0,
+        "right": "support_checking"
+      }
+    ],
+    "coverage": {
+      "full_history": {
+        "invalid": 0,
+        "missing": 12,
+        "valid": 0
+      },
+      "rereading": {
+        "invalid": 0,
+        "missing": 12,
+        "valid": 0
+      },
+      "support_checking": {
+        "invalid": 0,
+        "missing": 12,
+        "valid": 0
+      }
+    }
+  },
+  "incorrect": {
+    "contrasts": [
+      {
+        "complete": true,
+        "joint_accuracy_difference_right_minus_left": 0.0,
+        "left": "full_history",
+        "matched_valid_packets": 12,
+        "right": "rereading"
+      },
+      {
+        "complete": true,
+        "joint_accuracy_difference_right_minus_left": 0.0,
+        "left": "rereading",
+        "matched_valid_packets": 12,
+        "right": "support_checking"
+      },
+      {
+        "complete": true,
+        "joint_accuracy_difference_right_minus_left": 0.0,
+        "left": "full_history",
+        "matched_valid_packets": 12,
+        "right": "support_checking"
+      }
+    ],
+    "coverage": {
+      "full_history": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      },
+      "rereading": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      },
+      "support_checking": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      }
+    }
+  },
+  "malformed": {
+    "contrasts": [
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "full_history",
+        "matched_valid_packets": 11,
+        "right": "rereading"
+      },
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "rereading",
+        "matched_valid_packets": 11,
+        "right": "support_checking"
+      },
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "full_history",
+        "matched_valid_packets": 11,
+        "right": "support_checking"
+      }
+    ],
+    "coverage": {
+      "full_history": {
+        "invalid": 1,
+        "missing": 0,
+        "valid": 11
+      },
+      "rereading": {
+        "invalid": 1,
+        "missing": 0,
+        "valid": 11
+      },
+      "support_checking": {
+        "invalid": 1,
+        "missing": 0,
+        "valid": 11
+      }
+    }
+  },
+  "missing": {
+    "contrasts": [
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "full_history",
+        "matched_valid_packets": 11,
+        "right": "rereading"
+      },
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "rereading",
+        "matched_valid_packets": 11,
+        "right": "support_checking"
+      },
+      {
+        "complete": false,
+        "joint_accuracy_difference_right_minus_left": null,
+        "left": "full_history",
+        "matched_valid_packets": 11,
+        "right": "support_checking"
+      }
+    ],
+    "coverage": {
+      "full_history": {
+        "invalid": 0,
+        "missing": 1,
+        "valid": 11
+      },
+      "rereading": {
+        "invalid": 0,
+        "missing": 1,
+        "valid": 11
+      },
+      "support_checking": {
+        "invalid": 0,
+        "missing": 1,
+        "valid": 11
+      }
+    }
+  }
+}

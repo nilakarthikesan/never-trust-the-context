@@ -6,6 +6,8 @@ data/ACV/
 data/trajectory/
 *.jsonl
 !eval/fixtures/*.jsonl
+# Small authored NONLLM pilot artifacts are required for reproducible replay.
+!results/first-experiment/**/*.jsonl
 
 # Python
 __pycache__/

@@ -10,6 +10,24 @@ The repository implements a policy information/decision/enforcement pipeline, po
 
 The current offline results measure behavior on these small fixtures. They do not establish improved reliability for deployed LLM agents. Inline results from `TemplateWriter` describe the output permitted by the policy under fixed labels; they are not achieved scores from a live language model. Live writer and judge adapters are implemented, but broader evaluation remains open.
 
+## Evidence-revision pilot and review dashboard
+
+The newer pilot distinguishes historical reports, current source endorsement,
+and admissible support after withdrawals or replacements. Six authored
+development pairs, three public request conditions, and strict offline replay
+exercise the grading machinery. Saved results are scripted NONLLM controls,
+not model findings. Scientific review and live collection remain pending.
+
+Run `python3 dashboard/server.py` and open <http://127.0.0.1:8765> to inspect
+scenarios, saved measurements, requests, and a local review notebook.
+See the [dashboard guide](dashboard/README.md),
+[reproduction record](results/first-experiment/README.md),
+[working manuscript](paper/evidence-revision-pilot/main.tex), and
+[proposed research/exploration modes](design/workbench-modes.md).
+Custom-material ingestion, search, and live agent execution are not current
+dashboard features. Gold files in the development artifacts are for private
+grading and must not be supplied to evaluated models.
+
 ## Run the offline evaluation
 
 ```bash

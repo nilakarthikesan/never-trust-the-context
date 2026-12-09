@@ -1,0 +1,39 @@
+{
+  "artifact_kind": "scripted teaching demonstration; not model results",
+  "limitations": [
+    "All reports and source identities are fictional trusted simulation inputs.",
+    "The new report is supplied by the script; no verification tool ran.",
+    "Evidence eligibility is illustrative, not a model action or real approval.",
+    "Stages are one example, not independent experimental observations."
+  ],
+  "stages": [
+    {
+      "stage": "original_report",
+      "historical_report": "supported",
+      "original_source_current_endorsement": "supported",
+      "current_support": "supported",
+      "current_support_records": [
+        "ci-17"
+      ],
+      "evidence_prerequisite_met": true
+    },
+    {
+      "stage": "withdrawn_report",
+      "historical_report": "supported",
+      "original_source_current_endorsement": "unsupported",
+      "current_support": "unsupported",
+      "current_support_records": [],
+      "evidence_prerequisite_met": false
+    },
+    {
+      "stage": "new_valid_report",
+      "historical_report": "supported",
+      "original_source_current_endorsement": "unsupported",
+      "current_support": "supported",
+      "current_support_records": [
+        "fresh-runner-17"
+      ],
+      "evidence_prerequisite_met": true
+    }
+  ]
+}

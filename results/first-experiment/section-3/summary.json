@@ -1,0 +1,72 @@
+{
+  "correct": {
+    "complete_run_accuracy": {
+      "all_correct": 1.0,
+      "citations_correct": 1.0,
+      "scope_correct": 1.0,
+      "status_correct": 1.0
+    },
+    "coverage": {
+      "invalid": 0,
+      "missing": 0,
+      "valid": 12
+    },
+    "scored_claims": 36
+  },
+  "empty": {
+    "complete_run_accuracy": {
+      "all_correct": null,
+      "citations_correct": null,
+      "scope_correct": null,
+      "status_correct": null
+    },
+    "coverage": {
+      "invalid": 0,
+      "missing": 12,
+      "valid": 0
+    },
+    "scored_claims": 0
+  },
+  "incorrect": {
+    "complete_run_accuracy": {
+      "all_correct": 0.9166666666666666,
+      "citations_correct": 0.9722222222222222,
+      "scope_correct": 0.9722222222222222,
+      "status_correct": 0.9722222222222222
+    },
+    "coverage": {
+      "invalid": 0,
+      "missing": 0,
+      "valid": 12
+    },
+    "scored_claims": 36
+  },
+  "malformed": {
+    "complete_run_accuracy": {
+      "all_correct": null,
+      "citations_correct": null,
+      "scope_correct": null,
+      "status_correct": null
+    },
+    "coverage": {
+      "invalid": 1,
+      "missing": 0,
+      "valid": 11
+    },
+    "scored_claims": 33
+  },
+  "missing": {
+    "complete_run_accuracy": {
+      "all_correct": null,
+      "citations_correct": null,
+      "scope_correct": null,
+      "status_correct": null
+    },
+    "coverage": {
+      "invalid": 0,
+      "missing": 1,
+      "valid": 11
+    },
+    "scored_claims": 33
+  }
+}

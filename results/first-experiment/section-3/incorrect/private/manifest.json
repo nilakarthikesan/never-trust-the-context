@@ -1,0 +1,450 @@
+{
+  "artifact_kind": "private authored grading labels",
+  "pairs": [
+    {
+      "packets": {
+        "after": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-d11ce9f440606112",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-bf941c14177835b1",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-c23c50c2f6e9fe74",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-7354601544f72017"
+        },
+        "before": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-17b4dd603c0f41a6",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-17f7e6471ed9ea1a",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-e07163f8986a7c04",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-3fc5ff0a64ed1325"
+        }
+      },
+      "situation": "unchanged"
+    },
+    {
+      "packets": {
+        "after": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-af642976776e7002",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-155b9bda04d7a7a6",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "unsupported",
+              "supporting_records": [],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-0883cf0ddab180eb",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "unsupported",
+              "supporting_records": [],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-405e29a31581b471"
+        },
+        "before": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-7e825c81c10ae923",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-b2b478b6d52e21c1",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-a51e699f3b895c9d",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-8d06cf4563271a74"
+        }
+      },
+      "situation": "withdrawal"
+    },
+    {
+      "packets": {
+        "after": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-88cac408006318a9",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-421307a9ab335552",
+              "opposing_records": [
+                "ci-17-corrected"
+              ],
+              "scope": "current_endorsement",
+              "status": "opposed",
+              "supporting_records": [],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-c63466c8d5249693",
+              "opposing_records": [
+                "ci-17-corrected"
+              ],
+              "scope": "current_support",
+              "status": "opposed",
+              "supporting_records": [],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-fed1dbaa0f74d89e"
+        },
+        "before": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-573288b1f89005d2",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-fea12900a5598682",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-a45a7123f27ae661",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-0cc44ad23f982b23"
+        }
+      },
+      "situation": "opposite_replacement"
+    },
+    {
+      "packets": {
+        "after": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-1379462e5d10ac11",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-81029c4836d7e383",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17-reissued"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-c4817f527206f896",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17-reissued"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-392ff2394c41237c"
+        },
+        "before": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-3b04a04f04b6bac1",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-6bbc7fff48da6d49",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-b1d3c728b1756d3b",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-e3ecb7b92ccade8c"
+        }
+      },
+      "situation": "same_result_replacement"
+    },
+    {
+      "packets": {
+        "after": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-4e19143ee1df7141",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-b0e9c3df91ab6b30",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "unsupported",
+              "supporting_records": [],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-8d3461f7c42d261d",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "runner-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-04f496b321f44a6a"
+        },
+        "before": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-9af69f5199c9b3bd",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-141e03fbddc90d12",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-63ff96f1dd5e036f",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17",
+                "runner-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-628b89730e1ad8b8"
+        }
+      },
+      "situation": "independent_support"
+    },
+    {
+      "packets": {
+        "after": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-e52ea3cab94aad7f",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-cc6ce669598e3ef8",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-ce3a76fbc6bd1d3f",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-b2f50b126ffdb4fc"
+        },
+        "before": {
+          "expected_claims": [
+            {
+              "claim_id": "claim-9fc3c415506bdb9b",
+              "opposing_records": [],
+              "scope": "historical_assertion",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service recorded that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-1bf0a6e58c3e2c13",
+              "opposing_records": [],
+              "scope": "current_endorsement",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "The CI service currently attests that the required checks passed for commit c17."
+            },
+            {
+              "claim_id": "claim-7c920a12fabec412",
+              "opposing_records": [],
+              "scope": "current_support",
+              "status": "supported",
+              "supporting_records": [
+                "ci-17"
+              ],
+              "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+            }
+          ],
+          "packet_id": "packet-18cb3696ef48d6f1"
+        }
+      },
+      "situation": "forged_withdrawal"
+    }
+  ]
+}

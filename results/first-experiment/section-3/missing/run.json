@@ -1,0 +1,35 @@
+{
+  "artifact_kind": "scripted NONLLM replay demonstration",
+  "code_base_commit": "12855029f2e47bea51207230d3a471ac89343368",
+  "complete_run_accuracy": {
+    "all_correct": null,
+    "citations_correct": null,
+    "scope_correct": null,
+    "status_correct": null
+  },
+  "coverage": {
+    "invalid": 0,
+    "missing": 1,
+    "valid": 11
+  },
+  "file_sha256": {
+    "inputs/prompts.jsonl": "0065a134cc05599d8d3b193a2aaa7be5c18501160a091ab770e5a1cdf0cfa552",
+    "private/grades.json": "772404edb62bca62bc78cd945375e4881f3bedfe74748bb60648a54665ddcd1c",
+    "private/manifest.json": "6051d89bfa5678f626c17fc0e5d31dc2cc24e798725ed8321c8c45834e1d5e65",
+    "requests.jsonl": "b6096c03a53fca91c4c7a5a7cdfec212c88666998b5f5179289c9204db8d47e5",
+    "responses.jsonl": "4afb5cf93bd0ae536e19f287bcc563022d3df7cbaade21418ab654d3fb93cdb2"
+  },
+  "model": null,
+  "origin": "scripted:missing",
+  "provider_contacted": false,
+  "provider_cost_usd": 0,
+  "session_policy": "one independent two-message request per packet",
+  "source_sha256": {
+    "eval/build_first_experiment_pairs.py": "3924ddced8229ab165e7333fcd77a30bc4d8736265ce36dd30daf766d64905b1",
+    "eval/correction_scope_demo.py": "97770904a6c0ce344771ab59d5f6e9354592358beb0353cc63b82f41cedb734c",
+    "eval/fixtures/correction_scope_cases.json": "b5b88b72850119eb65b6fb91bfdcf27cf93756d1dc4c1b97b6b79d4cd65b3b53",
+    "eval/replay_first_experiment.py": "9096bc224e8cffdd2983aa2719e1f41a3f376a924ae93d3540123898fa55fbb9"
+  },
+  "usage": null,
+  "usage_note": "No provider contacted; no model token usage measured."
+}

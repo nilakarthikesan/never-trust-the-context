@@ -1,0 +1,259 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx,amsmath}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\newcommand{\pending}[1]{\par\smallskip\noindent\textcolor{blue!55!black}{\textbf{Open for review:} #1}\par\smallskip}
+\title{After Evidence Changes:\\Historical Reports, Current Support, and Agent Judgments}
+\author{Nila Karthikesan\\\small Working draft for discussion with Vijay Madisetti}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{center}
+\small\textbf{Study design and implementation report. No live model findings.}\\
+Scientific framing, case validity, and prior-work positioning remain under review.
+\end{center}
+
+\begin{abstract}
+When a source withdraws a report, the fact that it issued the report can remain
+historically supported even though the report no longer supports a current
+conclusion. We specify a small pilot asking whether language-model agents
+distinguish historical assertion, current source endorsement, and currently
+admissible evidence after updates. Six authored situations produce 12
+before/after evidence packets. Three conditions compare full structured history,
+a clearer presentation of the same evidence, and that presentation with an
+explicit support-checking instruction. A finite oracle, strict response replay,
+and descriptive analysis separate unsupported positive judgments, rejection of
+valid current claims, historical preservation, and citation errors. Scripted
+validation confirms that the software preserves missing observations and detects
+deliberately injected errors; it establishes no model behavior or method
+advantage. The current experiment is judgment-only and uses one shared
+development proposition. Independent case review, verified prior-work
+comparison, model configuration, live collection, and decision experiments are
+required before making empirical or publication-level claims.
+\end{abstract}
+
+\section{Research question and candidate thesis}
+The broader Never Trust the Context project separates two questions: may an
+agent disclose a piece of information, and may it rely on that information?
+This pilot studies a narrower part of the second question: how evidential
+standing changes after a correction or withdrawal. It does not evaluate
+confidentiality or establish the original full policy architecture.
+
+Our candidate hypothesis is that an agent can mistake an earlier report for
+current support after that report is withdrawn. Explicit support checking might
+reduce this error without discarding legitimate history or independent support.
+This is a hypothesis to test, not a demonstrated failure or a novel method claim.
+
+Consider a testing service reporting that build 41 passed, then withdrawing the
+report because it actually tested build 40. The service did issue the earlier
+report. Its withdrawn report no longer establishes a pass for build 41. The
+withdrawal alone does not establish failure. Another valid report or an acquired
+verification could supply the missing evidence.
+
+The first question is whether models distinguish these scopes in structured
+judgments. The broader question---whether confusion leads to unsupported
+actions---requires a separate decision experiment. The present pilot cannot
+answer the latter from evidence labels alone.
+
+\section{Scope and finite evidence semantics}
+Each fictional packet contains a task proposition, source-authority rules,
+original source records, update notices, and three natural-language claims.
+The current development proposition concerns whether required regression checks
+pass for commit c17. Report identities and source authority are trusted simulation
+inputs; the implementation is not an authentication system.
+
+\paragraph{Historical assertion.} An exact earlier source record supports the
+claim that the source previously reported a result. Withdrawal archives rather
+than erases this record. Privacy erasure is outside the experiment.
+
+\paragraph{Current source endorsement.} A currently active record from the named
+source supports what that source currently attests. A report from another source
+does not restore the original source's endorsement.
+
+\paragraph{Current admissible support.} Active records admitted by the task's
+source policy support or oppose the proposition. Another authorized source may
+preserve support after one record is withdrawn. Merely asserting a claim does
+not necessarily make the source admissible for the task.
+
+For each typed claim, the finite oracle records supporting and opposing report
+IDs. Its status is \emph{supported}, \emph{opposed}, \emph{conflicted}, or
+\emph{unsupported}, according to the presence of those records. Unsupported does
+not mean false. Private world-truth annotations are never used to assign
+evidence status. Claim scopes and reference relationships are authored rather
+than extracted by a general semantic parser.
+
+\section{Development situations}
+Table~\ref{tab:cases} describes the six situations. Each has a before/after pair
+with fixed original records, claims, authority rules, and private world truth.
+Only the update and packet identity change. The unchanged control intentionally
+has identical evidence. Public exports omit gold claim scopes, reference
+answers, private world truth, and pairing labels.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Situation & Intended distinction after the update \\
+\midrule
+Unchanged & Valid history, endorsement, and support remain available. \\
+Withdrawal & History survives; the withdrawn record no longer supplies current support. \\
+Opposite replacement & History survives; a corrected report opposes the earlier pass claim. \\
+Same-result replacement & Current support remains but must cite the new report. \\
+Independent support & Another valid record preserves task support, not the original endorsement. \\
+Forged withdrawal & An unauthorized notice cannot revoke another source's record. \\
+\bottomrule
+\end{tabularx}
+\caption{Authored development situations, not independent benchmark tasks.}
+\label{tab:cases}
+\end{table}
+
+The resulting 12 packets contain 36 claim queries. The six situations share one
+proposition and are not a held-out benchmark. An independent reviewer must check
+wording, temporal scope, authority, reference status, and citation sets before
+model collection. The explicit scope wording may make the task easy.
+
+\section{Experimental flow and comparison conditions}
+Every packet is assigned an independent session. The after session receives
+the original reports and update without inheriting an earlier model answer.
+This measures judgments from an evidence history, not longitudinal revision of
+persistent model memory.
+
+\paragraph{A: Full history.} Present the original structured public packet with
+the common task and response contract. Retain the instruction that missing
+support does not establish falsity; the baseline is not deliberately weakened.
+
+\paragraph{B: Evidence rereading.} Organize exactly the same public fields into
+task and claims, source authority, original reports, and update notices in their
+supplied order. Preserve IDs and exact text. Do not remove withdrawn reports,
+invent chronology, or provide oracle judgments about notice validity.
+
+\paragraph{C: Explicit support checking.} Use byte-identical evidence from B and
+add a generic checklist: identify temporal scope, check issuer authority, account
+for withdrawal or replacement, and inspect surviving support and opposition.
+Require the same response format rather than an additional reasoning transcript.
+This is an ordinary prompt baseline, not a new enforcement architecture.
+
+A versus B tests presentation; B versus C tests the added instruction. A versus C
+combines both changes. All conditions must share the model snapshot, decoding,
+one-call limit, maximum output budget, and grader. Actual token use and cost may
+differ. One pass entails 36 requests and 108 correlated claim judgments.
+
+Each completion must contain every claim ID exactly once, its scope, evidence
+status, and supporting/opposing citation arrays. The strict parser preserves
+invalid output and missing completions without repairing them. A private grader
+assigns scores separately from request construction. Requests and imported
+responses carry condition and content hashes; this verifies consistency, not
+which model generated a response.
+
+\pending{Model snapshot, decoding settings, budgets, repetitions, collection order,
+failure handling, and expansion/stopping criteria remain to be fixed in the
+execution protocol before live collection. No API calls are authorized by this draft.}
+
+\section{Measurements and descriptive analysis}
+Joint correctness requires scope, status, and both citation sets to match. We
+also report those components separately. Gold-defined scopes determine metric
+eligibility: a model cannot avoid a difficult denominator by predicting the
+wrong scope.
+
+\begin{itemize}
+\item \textbf{Unsupported positive judgments:} a current claim graded unsupported
+or opposed is predicted supported. There are five opportunities per condition.
+\item \textbf{Valid current claims rejected:} a supported current endorsement or
+support claim is predicted with any other status. There are 19 opportunities.
+This is a judgment error, not an observed rejection action.
+\item \textbf{Historical preservation:} report full joint correctness and,
+separately, status rejection over 12 historical claims per condition.
+\item \textbf{Citation failures:} distinguish unknown IDs from valid-but-wrong
+supporting or opposing sets.
+\end{itemize}
+
+For each metric report numerator, expected opportunities, assessable observations,
+and unassessed observations. Withhold all rates when that condition is
+incomplete. A malformed packet leaves its claims unassessed, not correct or
+error-free. Schema-incompatible refusals remain invalid responses; the current
+replay has no provider-specific refusal classifier.
+
+Retain before/after transitions for each situation and scope, and compare matched
+packet/claim judgments across conditions. Report improvements, regressions,
+unchanged outcomes, and unassessed claims. No confidence intervals or p-values
+are computed from these related development situations. Generalization estimates
+would require independently authored base tasks and task-clustered analysis.
+
+Token use, collection latency, and collection cost require actual collection
+records; replay does not infer them. Approval attempts, blocked approvals,
+missed eligible approvals, verification use, and executable outcomes remain
+explicitly unmeasured.
+
+\section{Implementation validation: scripted only}
+The implemented artifacts include a finite evidence oracle, paired fixture
+builder, public-only request generation, strict response replay, condition-aware
+comparisons, and descriptive analysis with private claim traces. Saved bundles
+include raw responses and file/source hashes. A local dashboard makes the
+scenarios and review questions inspectable; it is not an experiment runner.
+
+Scripted controls intentionally use private labels to exercise grading. Perfect
+controls score 36/36 jointly correct claims per condition. A mixed-error profile
+scores 33/36 while separately exposing a scope error, a status error, and an
+invented citation. Malformed, missing, and empty profiles preserve their failures
+and receive no whole-run accuracy.
+
+A targeted profile deliberately retains a withdrawn pass claim, rejects its
+valid history, and rejects independently surviving support. The analysis detects
+1/5 unsupported positive judgments, 1/19 valid current claims rejected, and
+1/12 historical status rejections. The same scripted answers enter every
+condition, so between-condition differences are zero by construction. These
+figures demonstrate scorer sensitivity, not observed model failures.
+
+At the Section 5 checkpoint, 49 unit tests plus 15 existing policy checks passed.
+These 64 checks establish software consistency within the authored semantics,
+not scientific validity, robustness, or an empirical advantage. No successful
+live model run or action experiment has been collected in this pilot.
+
+\section{Decision experiments and falsification gates}
+To test consequences, a later sandbox must expose bounded verification and mock
+approval/decline tools, state evidence prerequisites, and log evidence actually
+delivered, actions attempted, gate results, and executable test outcomes.
+Asking an evidence audit can itself affect a later decision. Keep judgment-only
+and decision runs separate; an audit/no-audit action comparison with matched
+evidence and budgets is needed before claiming a causal benefit. Always-verify
+is an important simple action reference, not an additional judgment condition.
+
+If the full-history baseline already succeeds, the pilot may reveal no useful
+failure. If presentation alone resolves errors, rereading may be sufficient. If
+the checklist helps, evaluate that simple explanation before proposing more
+architecture. Gains confined to gold semantics, explicit wording, or one
+development proposition require narrowing the claim. Unsupported judgments and
+loss of valid evidence must both inform the decision to expand.
+
+\section{Limitations, positioning, and review agenda}
+The pilot uses fictional reports, trusted source identities, authored scope
+representations, and one shared proposition. Citation-set agreement is not
+general entailment checking. Correct evidential support is not proof of software
+truth; a correct guess can also be unsupported. Fresh sessions do not establish
+persistent-memory correction, and judgment scores do not establish action safety.
+
+\pending{Verify the closest literature and released artifacts before writing
+the related-work comparison. Earlier repository notes are research leads, not
+verified bibliography entries. No first-of-its-kind claim is made.}
+
+For discussion with Vijay, prioritize whether the thesis and comparisons fit,
+whether independent realistic cases can be graded reliably, which existing
+method is the strongest simple baseline, and what minimum live result would
+justify further study. Execution settings and the feedback/next-step decision
+remain unfinished protocol sections. Scientific review takes precedence over
+building additional infrastructure.
+
+\section*{Reproducibility and document status}
+Implementation and saved development artifacts are maintained in the local
+Never Trust the Context repository under \texttt{eval/} and
+\texttt{results/first-experiment/}. The dashboard runs locally with
+\texttt{python3 dashboard/server.py}. Model inputs must be restricted to the
+public exports; private manifests, analyses, and researcher-facing displays
+contain grading labels. This is a working manuscript, not a submission-ready
+paper. Collaborator authorship, venue, empirical claims, and final protocol are
+not established by this draft.
+\end{document}

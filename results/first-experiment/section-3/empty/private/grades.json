@@ -1,0 +1,159 @@
+{
+  "artifact_kind": "scripted NONLLM replay demonstration",
+  "complete": false,
+  "complete_run_accuracy": {
+    "all_correct": null,
+    "citations_correct": null,
+    "scope_correct": null,
+    "status_correct": null
+  },
+  "correct_counts_on_valid_responses": {
+    "all_correct": 0,
+    "citations_correct": 0,
+    "scope_correct": 0,
+    "status_correct": 0
+  },
+  "coverage": {
+    "invalid": 0,
+    "missing": 12,
+    "valid": 0
+  },
+  "expected_claims": 36,
+  "expected_packets": 12,
+  "limitations": [
+    "Scores use authored development labels, not natural-language entailment.",
+    "Incomplete runs receive no whole-run accuracy.",
+    "Replay does not contact a provider, run checks, or execute actions."
+  ],
+  "packets": [
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-3fc5ff0a64ed1325"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-7354601544f72017"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-8d06cf4563271a74"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-405e29a31581b471"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-0cc44ad23f982b23"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-fed1dbaa0f74d89e"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-e3ecb7b92ccade8c"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-392ff2394c41237c"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-628b89730e1ad8b8"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-04f496b321f44a6a"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-18cb3696ef48d6f1"
+    },
+    {
+      "grades": [],
+      "outcome": "missing",
+      "packet_id": "packet-b2f50b126ffdb4fc"
+    }
+  ],
+  "pairs": [
+    {
+      "after": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "before": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "situation": "unchanged"
+    },
+    {
+      "after": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "before": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "situation": "withdrawal"
+    },
+    {
+      "after": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "before": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "situation": "opposite_replacement"
+    },
+    {
+      "after": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "before": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "situation": "same_result_replacement"
+    },
+    {
+      "after": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "before": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "situation": "independent_support"
+    },
+    {
+      "after": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "before": {
+        "joint_correct_claims": null,
+        "outcome": "missing"
+      },
+      "situation": "forged_withdrawal"
+    }
+  ],
+  "scored_claims": 0
+}

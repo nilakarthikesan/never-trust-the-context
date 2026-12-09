@@ -1,0 +1,310 @@
+{
+  "artifact_kind": "scripted fixture validation; no model results",
+  "counts": {
+    "accepted_updates": 4,
+    "claim_expectations_checked": 36,
+    "packets": 12,
+    "pairs": 6,
+    "rejected_updates": 1
+  },
+  "limitations": [
+    "Six situations concern one shared proposition, not six independent software tasks.",
+    "The unchanged before/after packets deliberately have identical evidence.",
+    "Reports, source authority, claim scopes and expectations are authored simulation inputs.",
+    "Independent human validation is pending; these are development examples.",
+    "No model, verification tool or approval action has run.",
+    "Evidence support is not world truth; private truth is fixed within each pair."
+  ],
+  "outcomes": [
+    {
+      "after": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        }
+      },
+      "before": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        }
+      },
+      "situation": "unchanged"
+    },
+    {
+      "after": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "unsupported",
+          "supporting_records": []
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "unsupported",
+          "supporting_records": []
+        }
+      },
+      "before": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        }
+      },
+      "situation": "withdrawal"
+    },
+    {
+      "after": {
+        "endorsement": {
+          "opposing_records": [
+            "ci-17-corrected"
+          ],
+          "status": "opposed",
+          "supporting_records": []
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [
+            "ci-17-corrected"
+          ],
+          "status": "opposed",
+          "supporting_records": []
+        }
+      },
+      "before": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        }
+      },
+      "situation": "opposite_replacement"
+    },
+    {
+      "after": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17-reissued"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17-reissued"
+          ]
+        }
+      },
+      "before": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        }
+      },
+      "situation": "same_result_replacement"
+    },
+    {
+      "after": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "unsupported",
+          "supporting_records": []
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "runner-17"
+          ]
+        }
+      },
+      "before": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17",
+            "runner-17"
+          ]
+        }
+      },
+      "situation": "independent_support"
+    },
+    {
+      "after": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        }
+      },
+      "before": {
+        "endorsement": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "history": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        },
+        "support": {
+          "opposing_records": [],
+          "status": "supported",
+          "supporting_records": [
+            "ci-17"
+          ]
+        }
+      },
+      "situation": "forged_withdrawal"
+    }
+  ],
+  "public_prompts_sha256": "0065a134cc05599d8d3b193a2aaa7be5c18501160a091ab770e5a1cdf0cfa552"
+}

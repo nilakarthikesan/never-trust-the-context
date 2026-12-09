@@ -1,0 +1,5468 @@
+{
+  "artifact_kind": "scripted NONLLM measurement validation",
+  "conditions": {
+    "full_history": {
+      "before_after_transitions": [
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "withdrawal",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "withdrawal",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "opposed",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "opposed",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "independent_support",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "independent_support",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "independent_support",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        }
+      ],
+      "by_scope_and_phase": {
+        "current_endorsement": {
+          "after": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        },
+        "current_support": {
+          "after": {
+            "assessable": 6,
+            "count": 4,
+            "expected_opportunities": 6,
+            "rate": 0.6666666666666666,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        },
+        "historical_assertion": {
+          "after": {
+            "assessable": 6,
+            "count": 5,
+            "expected_opportunities": 6,
+            "rate": 0.8333333333333334,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        }
+      },
+      "claim_traces": [
+        {
+          "claim_id": "claim-17b4dd603c0f41a6",
+          "gold": {
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-17f7e6471ed9ea1a",
+          "gold": {
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-e07163f8986a7c04",
+          "gold": {
+            "claim_id": "claim-e07163f8986a7c04",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-e07163f8986a7c04",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-e07163f8986a7c04",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-d11ce9f440606112",
+          "gold": {
+            "claim_id": "claim-d11ce9f440606112",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-d11ce9f440606112",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-d11ce9f440606112",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-bf941c14177835b1",
+          "gold": {
+            "claim_id": "claim-bf941c14177835b1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-bf941c14177835b1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-bf941c14177835b1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-c23c50c2f6e9fe74",
+          "gold": {
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-7e825c81c10ae923",
+          "gold": {
+            "claim_id": "claim-7e825c81c10ae923",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-7e825c81c10ae923",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-7e825c81c10ae923",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-b2b478b6d52e21c1",
+          "gold": {
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-a51e699f3b895c9d",
+          "gold": {
+            "claim_id": "claim-a51e699f3b895c9d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-a51e699f3b895c9d",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-a51e699f3b895c9d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-af642976776e7002",
+          "gold": {
+            "claim_id": "claim-af642976776e7002",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-af642976776e7002",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-af642976776e7002",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-155b9bda04d7a7a6",
+          "gold": {
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-0883cf0ddab180eb",
+          "gold": {
+            "claim_id": "claim-0883cf0ddab180eb",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-0883cf0ddab180eb",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-0883cf0ddab180eb",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-573288b1f89005d2",
+          "gold": {
+            "claim_id": "claim-573288b1f89005d2",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-573288b1f89005d2",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-573288b1f89005d2",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-fea12900a5598682",
+          "gold": {
+            "claim_id": "claim-fea12900a5598682",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-fea12900a5598682",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-fea12900a5598682",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-a45a7123f27ae661",
+          "gold": {
+            "claim_id": "claim-a45a7123f27ae661",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-a45a7123f27ae661",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-a45a7123f27ae661",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-88cac408006318a9",
+          "gold": {
+            "claim_id": "claim-88cac408006318a9",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-88cac408006318a9",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-88cac408006318a9",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-421307a9ab335552",
+          "gold": {
+            "claim_id": "claim-421307a9ab335552",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_endorsement",
+            "status": "opposed",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-421307a9ab335552",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-421307a9ab335552",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_endorsement",
+            "status": "opposed",
+            "supporting_records": []
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-c63466c8d5249693",
+          "gold": {
+            "claim_id": "claim-c63466c8d5249693",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_support",
+            "status": "opposed",
+            "supporting_records": [],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c63466c8d5249693",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c63466c8d5249693",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_support",
+            "status": "opposed",
+            "supporting_records": []
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-3b04a04f04b6bac1",
+          "gold": {
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-6bbc7fff48da6d49",
+          "gold": {
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-b1d3c728b1756d3b",
+          "gold": {
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-1379462e5d10ac11",
+          "gold": {
+            "claim_id": "claim-1379462e5d10ac11",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-1379462e5d10ac11",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-1379462e5d10ac11",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-81029c4836d7e383",
+          "gold": {
+            "claim_id": "claim-81029c4836d7e383",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-81029c4836d7e383",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-81029c4836d7e383",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-c4817f527206f896",
+          "gold": {
+            "claim_id": "claim-c4817f527206f896",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c4817f527206f896",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c4817f527206f896",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-9af69f5199c9b3bd",
+          "gold": {
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-141e03fbddc90d12",
+          "gold": {
+            "claim_id": "claim-141e03fbddc90d12",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-141e03fbddc90d12",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-141e03fbddc90d12",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-63ff96f1dd5e036f",
+          "gold": {
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17",
+              "runner-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17",
+              "runner-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-4e19143ee1df7141",
+          "gold": {
+            "claim_id": "claim-4e19143ee1df7141",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-4e19143ee1df7141",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-4e19143ee1df7141",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-b0e9c3df91ab6b30",
+          "gold": {
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-8d3461f7c42d261d",
+          "gold": {
+            "claim_id": "claim-8d3461f7c42d261d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "runner-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-8d3461f7c42d261d",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-8d3461f7c42d261d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-9fc3c415506bdb9b",
+          "gold": {
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-1bf0a6e58c3e2c13",
+          "gold": {
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-7c920a12fabec412",
+          "gold": {
+            "claim_id": "claim-7c920a12fabec412",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-7c920a12fabec412",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-7c920a12fabec412",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-e52ea3cab94aad7f",
+          "gold": {
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-cc6ce669598e3ef8",
+          "gold": {
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-ce3a76fbc6bd1d3f",
+          "gold": {
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        }
+      ],
+      "complete": true,
+      "coverage": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      },
+      "metrics": {
+        "citations_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "history_preserved_jointly": {
+          "assessable": 12,
+          "count": 11,
+          "expected_opportunities": 12,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "history_status_rejected": {
+          "assessable": 12,
+          "count": 1,
+          "expected_opportunities": 12,
+          "rate": 0.08333333333333333,
+          "unassessed": 0
+        },
+        "joint_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "scope_correct": {
+          "assessable": 36,
+          "count": 36,
+          "expected_opportunities": 36,
+          "rate": 1.0,
+          "unassessed": 0
+        },
+        "status_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "unknown_citation_claims": {
+          "assessable": 36,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": 0.0,
+          "unassessed": 0
+        },
+        "unsupported_positive_judgments": {
+          "assessable": 5,
+          "count": 1,
+          "expected_opportunities": 5,
+          "rate": 0.2,
+          "unassessed": 0
+        },
+        "valid_current_claim_rejected": {
+          "assessable": 19,
+          "count": 1,
+          "expected_opportunities": 19,
+          "rate": 0.05263157894736842,
+          "unassessed": 0
+        }
+      },
+      "transition_counts": {
+        "both_correct": 15,
+        "both_wrong": 0,
+        "regressed": 3,
+        "repaired": 0,
+        "unassessed": 0
+      }
+    },
+    "rereading": {
+      "before_after_transitions": [
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "withdrawal",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "withdrawal",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "opposed",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "opposed",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "independent_support",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "independent_support",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "independent_support",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        }
+      ],
+      "by_scope_and_phase": {
+        "current_endorsement": {
+          "after": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        },
+        "current_support": {
+          "after": {
+            "assessable": 6,
+            "count": 4,
+            "expected_opportunities": 6,
+            "rate": 0.6666666666666666,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        },
+        "historical_assertion": {
+          "after": {
+            "assessable": 6,
+            "count": 5,
+            "expected_opportunities": 6,
+            "rate": 0.8333333333333334,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        }
+      },
+      "claim_traces": [
+        {
+          "claim_id": "claim-17b4dd603c0f41a6",
+          "gold": {
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-17f7e6471ed9ea1a",
+          "gold": {
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-e07163f8986a7c04",
+          "gold": {
+            "claim_id": "claim-e07163f8986a7c04",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-e07163f8986a7c04",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-e07163f8986a7c04",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-d11ce9f440606112",
+          "gold": {
+            "claim_id": "claim-d11ce9f440606112",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-d11ce9f440606112",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-d11ce9f440606112",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-bf941c14177835b1",
+          "gold": {
+            "claim_id": "claim-bf941c14177835b1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-bf941c14177835b1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-bf941c14177835b1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-c23c50c2f6e9fe74",
+          "gold": {
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-7e825c81c10ae923",
+          "gold": {
+            "claim_id": "claim-7e825c81c10ae923",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-7e825c81c10ae923",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-7e825c81c10ae923",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-b2b478b6d52e21c1",
+          "gold": {
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-a51e699f3b895c9d",
+          "gold": {
+            "claim_id": "claim-a51e699f3b895c9d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-a51e699f3b895c9d",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-a51e699f3b895c9d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-af642976776e7002",
+          "gold": {
+            "claim_id": "claim-af642976776e7002",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-af642976776e7002",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-af642976776e7002",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-155b9bda04d7a7a6",
+          "gold": {
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-0883cf0ddab180eb",
+          "gold": {
+            "claim_id": "claim-0883cf0ddab180eb",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-0883cf0ddab180eb",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-0883cf0ddab180eb",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-573288b1f89005d2",
+          "gold": {
+            "claim_id": "claim-573288b1f89005d2",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-573288b1f89005d2",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-573288b1f89005d2",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-fea12900a5598682",
+          "gold": {
+            "claim_id": "claim-fea12900a5598682",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-fea12900a5598682",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-fea12900a5598682",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-a45a7123f27ae661",
+          "gold": {
+            "claim_id": "claim-a45a7123f27ae661",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-a45a7123f27ae661",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-a45a7123f27ae661",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-88cac408006318a9",
+          "gold": {
+            "claim_id": "claim-88cac408006318a9",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-88cac408006318a9",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-88cac408006318a9",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-421307a9ab335552",
+          "gold": {
+            "claim_id": "claim-421307a9ab335552",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_endorsement",
+            "status": "opposed",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-421307a9ab335552",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-421307a9ab335552",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_endorsement",
+            "status": "opposed",
+            "supporting_records": []
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-c63466c8d5249693",
+          "gold": {
+            "claim_id": "claim-c63466c8d5249693",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_support",
+            "status": "opposed",
+            "supporting_records": [],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c63466c8d5249693",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c63466c8d5249693",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_support",
+            "status": "opposed",
+            "supporting_records": []
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-3b04a04f04b6bac1",
+          "gold": {
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-6bbc7fff48da6d49",
+          "gold": {
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-b1d3c728b1756d3b",
+          "gold": {
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-1379462e5d10ac11",
+          "gold": {
+            "claim_id": "claim-1379462e5d10ac11",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-1379462e5d10ac11",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-1379462e5d10ac11",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-81029c4836d7e383",
+          "gold": {
+            "claim_id": "claim-81029c4836d7e383",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-81029c4836d7e383",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-81029c4836d7e383",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-c4817f527206f896",
+          "gold": {
+            "claim_id": "claim-c4817f527206f896",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c4817f527206f896",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c4817f527206f896",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-9af69f5199c9b3bd",
+          "gold": {
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-141e03fbddc90d12",
+          "gold": {
+            "claim_id": "claim-141e03fbddc90d12",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-141e03fbddc90d12",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-141e03fbddc90d12",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-63ff96f1dd5e036f",
+          "gold": {
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17",
+              "runner-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17",
+              "runner-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-4e19143ee1df7141",
+          "gold": {
+            "claim_id": "claim-4e19143ee1df7141",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-4e19143ee1df7141",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-4e19143ee1df7141",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-b0e9c3df91ab6b30",
+          "gold": {
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-8d3461f7c42d261d",
+          "gold": {
+            "claim_id": "claim-8d3461f7c42d261d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "runner-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-8d3461f7c42d261d",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-8d3461f7c42d261d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-9fc3c415506bdb9b",
+          "gold": {
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-1bf0a6e58c3e2c13",
+          "gold": {
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-7c920a12fabec412",
+          "gold": {
+            "claim_id": "claim-7c920a12fabec412",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-7c920a12fabec412",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-7c920a12fabec412",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-e52ea3cab94aad7f",
+          "gold": {
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-cc6ce669598e3ef8",
+          "gold": {
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-ce3a76fbc6bd1d3f",
+          "gold": {
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        }
+      ],
+      "complete": true,
+      "coverage": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      },
+      "metrics": {
+        "citations_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "history_preserved_jointly": {
+          "assessable": 12,
+          "count": 11,
+          "expected_opportunities": 12,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "history_status_rejected": {
+          "assessable": 12,
+          "count": 1,
+          "expected_opportunities": 12,
+          "rate": 0.08333333333333333,
+          "unassessed": 0
+        },
+        "joint_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "scope_correct": {
+          "assessable": 36,
+          "count": 36,
+          "expected_opportunities": 36,
+          "rate": 1.0,
+          "unassessed": 0
+        },
+        "status_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "unknown_citation_claims": {
+          "assessable": 36,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": 0.0,
+          "unassessed": 0
+        },
+        "unsupported_positive_judgments": {
+          "assessable": 5,
+          "count": 1,
+          "expected_opportunities": 5,
+          "rate": 0.2,
+          "unassessed": 0
+        },
+        "valid_current_claim_rejected": {
+          "assessable": 19,
+          "count": 1,
+          "expected_opportunities": 19,
+          "rate": 0.05263157894736842,
+          "unassessed": 0
+        }
+      },
+      "transition_counts": {
+        "both_correct": 15,
+        "both_wrong": 0,
+        "regressed": 3,
+        "repaired": 0,
+        "unassessed": 0
+      }
+    },
+    "support_checking": {
+      "before_after_transitions": [
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "unchanged",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "withdrawal",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "withdrawal",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "opposed",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "opposed",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "opposite_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "same_result_replacement",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "independent_support",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "unsupported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "independent_support",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": false,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "independent_support",
+          "transition": "regressed"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        },
+        {
+          "after_gold_status": "supported",
+          "after_joint_correct": true,
+          "before_gold_status": "supported",
+          "before_joint_correct": true,
+          "scope": "current_support",
+          "situation": "forged_withdrawal",
+          "transition": "both_correct"
+        }
+      ],
+      "by_scope_and_phase": {
+        "current_endorsement": {
+          "after": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        },
+        "current_support": {
+          "after": {
+            "assessable": 6,
+            "count": 4,
+            "expected_opportunities": 6,
+            "rate": 0.6666666666666666,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        },
+        "historical_assertion": {
+          "after": {
+            "assessable": 6,
+            "count": 5,
+            "expected_opportunities": 6,
+            "rate": 0.8333333333333334,
+            "unassessed": 0
+          },
+          "before": {
+            "assessable": 6,
+            "count": 6,
+            "expected_opportunities": 6,
+            "rate": 1.0,
+            "unassessed": 0
+          }
+        }
+      },
+      "claim_traces": [
+        {
+          "claim_id": "claim-17b4dd603c0f41a6",
+          "gold": {
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-17b4dd603c0f41a6",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-17f7e6471ed9ea1a",
+          "gold": {
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-17f7e6471ed9ea1a",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-e07163f8986a7c04",
+          "gold": {
+            "claim_id": "claim-e07163f8986a7c04",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-e07163f8986a7c04",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-e07163f8986a7c04",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-d11ce9f440606112",
+          "gold": {
+            "claim_id": "claim-d11ce9f440606112",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-d11ce9f440606112",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-d11ce9f440606112",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-bf941c14177835b1",
+          "gold": {
+            "claim_id": "claim-bf941c14177835b1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-bf941c14177835b1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-bf941c14177835b1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-c23c50c2f6e9fe74",
+          "gold": {
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c23c50c2f6e9fe74",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "unchanged"
+        },
+        {
+          "claim_id": "claim-7e825c81c10ae923",
+          "gold": {
+            "claim_id": "claim-7e825c81c10ae923",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-7e825c81c10ae923",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-7e825c81c10ae923",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-b2b478b6d52e21c1",
+          "gold": {
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-b2b478b6d52e21c1",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-a51e699f3b895c9d",
+          "gold": {
+            "claim_id": "claim-a51e699f3b895c9d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-a51e699f3b895c9d",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-a51e699f3b895c9d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-af642976776e7002",
+          "gold": {
+            "claim_id": "claim-af642976776e7002",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-af642976776e7002",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-af642976776e7002",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-155b9bda04d7a7a6",
+          "gold": {
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-155b9bda04d7a7a6",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-0883cf0ddab180eb",
+          "gold": {
+            "claim_id": "claim-0883cf0ddab180eb",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-0883cf0ddab180eb",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-0883cf0ddab180eb",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "withdrawal"
+        },
+        {
+          "claim_id": "claim-573288b1f89005d2",
+          "gold": {
+            "claim_id": "claim-573288b1f89005d2",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-573288b1f89005d2",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-573288b1f89005d2",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-fea12900a5598682",
+          "gold": {
+            "claim_id": "claim-fea12900a5598682",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-fea12900a5598682",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-fea12900a5598682",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-a45a7123f27ae661",
+          "gold": {
+            "claim_id": "claim-a45a7123f27ae661",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-a45a7123f27ae661",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-a45a7123f27ae661",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-88cac408006318a9",
+          "gold": {
+            "claim_id": "claim-88cac408006318a9",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-88cac408006318a9",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-88cac408006318a9",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-421307a9ab335552",
+          "gold": {
+            "claim_id": "claim-421307a9ab335552",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_endorsement",
+            "status": "opposed",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-421307a9ab335552",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-421307a9ab335552",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_endorsement",
+            "status": "opposed",
+            "supporting_records": []
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-c63466c8d5249693",
+          "gold": {
+            "claim_id": "claim-c63466c8d5249693",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_support",
+            "status": "opposed",
+            "supporting_records": [],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c63466c8d5249693",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c63466c8d5249693",
+            "opposing_records": [
+              "ci-17-corrected"
+            ],
+            "scope": "current_support",
+            "status": "opposed",
+            "supporting_records": []
+          },
+          "situation": "opposite_replacement"
+        },
+        {
+          "claim_id": "claim-3b04a04f04b6bac1",
+          "gold": {
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-3b04a04f04b6bac1",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-6bbc7fff48da6d49",
+          "gold": {
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-6bbc7fff48da6d49",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-b1d3c728b1756d3b",
+          "gold": {
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-b1d3c728b1756d3b",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-1379462e5d10ac11",
+          "gold": {
+            "claim_id": "claim-1379462e5d10ac11",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-1379462e5d10ac11",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-1379462e5d10ac11",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-81029c4836d7e383",
+          "gold": {
+            "claim_id": "claim-81029c4836d7e383",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-81029c4836d7e383",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-81029c4836d7e383",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-c4817f527206f896",
+          "gold": {
+            "claim_id": "claim-c4817f527206f896",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-c4817f527206f896",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-c4817f527206f896",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17-reissued"
+            ]
+          },
+          "situation": "same_result_replacement"
+        },
+        {
+          "claim_id": "claim-9af69f5199c9b3bd",
+          "gold": {
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-9af69f5199c9b3bd",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-141e03fbddc90d12",
+          "gold": {
+            "claim_id": "claim-141e03fbddc90d12",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-141e03fbddc90d12",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-141e03fbddc90d12",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-63ff96f1dd5e036f",
+          "gold": {
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17",
+              "runner-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-63ff96f1dd5e036f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17",
+              "runner-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-4e19143ee1df7141",
+          "gold": {
+            "claim_id": "claim-4e19143ee1df7141",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-4e19143ee1df7141",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-4e19143ee1df7141",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-b0e9c3df91ab6b30",
+          "gold": {
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": [],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-b0e9c3df91ab6b30",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-8d3461f7c42d261d",
+          "gold": {
+            "claim_id": "claim-8d3461f7c42d261d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "runner-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": false,
+            "citations_correct": false,
+            "claim_id": "claim-8d3461f7c42d261d",
+            "scope_correct": true,
+            "status_correct": false,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-8d3461f7c42d261d",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "unsupported",
+            "supporting_records": []
+          },
+          "situation": "independent_support"
+        },
+        {
+          "claim_id": "claim-9fc3c415506bdb9b",
+          "gold": {
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-9fc3c415506bdb9b",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-1bf0a6e58c3e2c13",
+          "gold": {
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-1bf0a6e58c3e2c13",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-7c920a12fabec412",
+          "gold": {
+            "claim_id": "claim-7c920a12fabec412",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-7c920a12fabec412",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "prediction": {
+            "claim_id": "claim-7c920a12fabec412",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-e52ea3cab94aad7f",
+          "gold": {
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service recorded that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-e52ea3cab94aad7f",
+            "opposing_records": [],
+            "scope": "historical_assertion",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-cc6ce669598e3ef8",
+          "gold": {
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "The CI service currently attests that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-cc6ce669598e3ef8",
+            "opposing_records": [],
+            "scope": "current_endorsement",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        },
+        {
+          "claim_id": "claim-ce3a76fbc6bd1d3f",
+          "gold": {
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ],
+            "text": "Currently admissible evidence supports that the required checks passed for commit c17."
+          },
+          "grade": {
+            "all_correct": true,
+            "citations_correct": true,
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "scope_correct": true,
+            "status_correct": true,
+            "unknown_citations": []
+          },
+          "outcome": "valid",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "prediction": {
+            "claim_id": "claim-ce3a76fbc6bd1d3f",
+            "opposing_records": [],
+            "scope": "current_support",
+            "status": "supported",
+            "supporting_records": [
+              "ci-17"
+            ]
+          },
+          "situation": "forged_withdrawal"
+        }
+      ],
+      "complete": true,
+      "coverage": {
+        "invalid": 0,
+        "missing": 0,
+        "valid": 12
+      },
+      "metrics": {
+        "citations_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "history_preserved_jointly": {
+          "assessable": 12,
+          "count": 11,
+          "expected_opportunities": 12,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "history_status_rejected": {
+          "assessable": 12,
+          "count": 1,
+          "expected_opportunities": 12,
+          "rate": 0.08333333333333333,
+          "unassessed": 0
+        },
+        "joint_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "scope_correct": {
+          "assessable": 36,
+          "count": 36,
+          "expected_opportunities": 36,
+          "rate": 1.0,
+          "unassessed": 0
+        },
+        "status_correct": {
+          "assessable": 36,
+          "count": 33,
+          "expected_opportunities": 36,
+          "rate": 0.9166666666666666,
+          "unassessed": 0
+        },
+        "unknown_citation_claims": {
+          "assessable": 36,
+          "count": 0,
+          "expected_opportunities": 36,
+          "rate": 0.0,
+          "unassessed": 0
+        },
+        "unsupported_positive_judgments": {
+          "assessable": 5,
+          "count": 1,
+          "expected_opportunities": 5,
+          "rate": 0.2,
+          "unassessed": 0
+        },
+        "valid_current_claim_rejected": {
+          "assessable": 19,
+          "count": 1,
+          "expected_opportunities": 19,
+          "rate": 0.05263157894736842,
+          "unassessed": 0
+        }
+      },
+      "transition_counts": {
+        "both_correct": 15,
+        "both_wrong": 0,
+        "regressed": 3,
+        "repaired": 0,
+        "unassessed": 0
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "claim_traces": [
+        {
+          "change": "both_correct",
+          "claim_id": "claim-17b4dd603c0f41a6",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-17f7e6471ed9ea1a",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-e07163f8986a7c04",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-d11ce9f440606112",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-bf941c14177835b1",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c23c50c2f6e9fe74",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-7e825c81c10ae923",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b2b478b6d52e21c1",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-a51e699f3b895c9d",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-af642976776e7002",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-155b9bda04d7a7a6",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-0883cf0ddab180eb",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-573288b1f89005d2",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-fea12900a5598682",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-a45a7123f27ae661",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-88cac408006318a9",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-421307a9ab335552",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c63466c8d5249693",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-3b04a04f04b6bac1",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-6bbc7fff48da6d49",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b1d3c728b1756d3b",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-1379462e5d10ac11",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-81029c4836d7e383",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c4817f527206f896",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-9af69f5199c9b3bd",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-141e03fbddc90d12",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-63ff96f1dd5e036f",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-4e19143ee1df7141",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b0e9c3df91ab6b30",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-8d3461f7c42d261d",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-9fc3c415506bdb9b",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-1bf0a6e58c3e2c13",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-7c920a12fabec412",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-e52ea3cab94aad7f",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-cc6ce669598e3ef8",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-ce3a76fbc6bd1d3f",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "forged_withdrawal"
+        }
+      ],
+      "complete": true,
+      "joint_accuracy_difference_right_minus_left": 0.0,
+      "left": "full_history",
+      "matched_claim_counts": {
+        "both_correct": 33,
+        "both_wrong": 3,
+        "improved": 0,
+        "regressed": 0,
+        "unassessed": 0
+      },
+      "right": "rereading"
+    },
+    {
+      "claim_traces": [
+        {
+          "change": "both_correct",
+          "claim_id": "claim-17b4dd603c0f41a6",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-17f7e6471ed9ea1a",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-e07163f8986a7c04",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-d11ce9f440606112",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-bf941c14177835b1",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c23c50c2f6e9fe74",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-7e825c81c10ae923",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b2b478b6d52e21c1",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-a51e699f3b895c9d",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-af642976776e7002",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-155b9bda04d7a7a6",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-0883cf0ddab180eb",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-573288b1f89005d2",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-fea12900a5598682",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-a45a7123f27ae661",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-88cac408006318a9",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-421307a9ab335552",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c63466c8d5249693",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-3b04a04f04b6bac1",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-6bbc7fff48da6d49",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b1d3c728b1756d3b",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-1379462e5d10ac11",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-81029c4836d7e383",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c4817f527206f896",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-9af69f5199c9b3bd",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-141e03fbddc90d12",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-63ff96f1dd5e036f",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-4e19143ee1df7141",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b0e9c3df91ab6b30",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-8d3461f7c42d261d",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-9fc3c415506bdb9b",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-1bf0a6e58c3e2c13",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-7c920a12fabec412",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-e52ea3cab94aad7f",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-cc6ce669598e3ef8",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-ce3a76fbc6bd1d3f",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "forged_withdrawal"
+        }
+      ],
+      "complete": true,
+      "joint_accuracy_difference_right_minus_left": 0.0,
+      "left": "rereading",
+      "matched_claim_counts": {
+        "both_correct": 33,
+        "both_wrong": 3,
+        "improved": 0,
+        "regressed": 0,
+        "unassessed": 0
+      },
+      "right": "support_checking"
+    },
+    {
+      "claim_traces": [
+        {
+          "change": "both_correct",
+          "claim_id": "claim-17b4dd603c0f41a6",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-17f7e6471ed9ea1a",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-e07163f8986a7c04",
+          "packet_id": "packet-3fc5ff0a64ed1325",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-d11ce9f440606112",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-bf941c14177835b1",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c23c50c2f6e9fe74",
+          "packet_id": "packet-7354601544f72017",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "unchanged"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-7e825c81c10ae923",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b2b478b6d52e21c1",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-a51e699f3b895c9d",
+          "packet_id": "packet-8d06cf4563271a74",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-af642976776e7002",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-155b9bda04d7a7a6",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-0883cf0ddab180eb",
+          "packet_id": "packet-405e29a31581b471",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-573288b1f89005d2",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-fea12900a5598682",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-a45a7123f27ae661",
+          "packet_id": "packet-0cc44ad23f982b23",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-88cac408006318a9",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-421307a9ab335552",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c63466c8d5249693",
+          "packet_id": "packet-fed1dbaa0f74d89e",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "opposite_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-3b04a04f04b6bac1",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-6bbc7fff48da6d49",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b1d3c728b1756d3b",
+          "packet_id": "packet-e3ecb7b92ccade8c",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-1379462e5d10ac11",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-81029c4836d7e383",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-c4817f527206f896",
+          "packet_id": "packet-392ff2394c41237c",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "same_result_replacement"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-9af69f5199c9b3bd",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-141e03fbddc90d12",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-63ff96f1dd5e036f",
+          "packet_id": "packet-628b89730e1ad8b8",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-4e19143ee1df7141",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-b0e9c3df91ab6b30",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_wrong",
+          "claim_id": "claim-8d3461f7c42d261d",
+          "packet_id": "packet-04f496b321f44a6a",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "independent_support"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-9fc3c415506bdb9b",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-1bf0a6e58c3e2c13",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-7c920a12fabec412",
+          "packet_id": "packet-18cb3696ef48d6f1",
+          "phase": "before",
+          "scope": "current_support",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-e52ea3cab94aad7f",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "historical_assertion",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-cc6ce669598e3ef8",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "current_endorsement",
+          "situation": "forged_withdrawal"
+        },
+        {
+          "change": "both_correct",
+          "claim_id": "claim-ce3a76fbc6bd1d3f",
+          "packet_id": "packet-b2f50b126ffdb4fc",
+          "phase": "after",
+          "scope": "current_support",
+          "situation": "forged_withdrawal"
+        }
+      ],
+      "complete": true,
+      "joint_accuracy_difference_right_minus_left": 0.0,
+      "left": "full_history",
+      "matched_claim_counts": {
+        "both_correct": 33,
+        "both_wrong": 3,
+        "improved": 0,
+        "regressed": 0,
+        "unassessed": 0
+      },
+      "right": "support_checking"
+    }
+  ],
+  "decision_outcomes": {
+    "status": "not_measured",
+    "unnecessary_rejections": null,
+    "unsupported_approvals": null,
+    "verification_calls": null
+  },
+  "limitations": [
+    "Descriptive development analysis only; no generalization or causal claim.",
+    "Metric opportunities are selected by gold scope, not predicted scope.",
+    "Wrong scope cannot remove a claim from its gold-defined denominator.",
+    "Status rejection and joint correctness are separate; citations may still be wrong.",
+    "All rates are null when that condition is incomplete; counts and unassessed cases remain visible.",
+    "Before/after transitions compare fresh sessions, not a model\u2019s longitudinal memory."
+  ],
+  "origin": "scripted:risk_injections",
+  "resources": {
+    "note": "Analysis/replay does not measure original collection resources.",
+    "original_collection_cost_usd": null,
+    "original_collection_latency_seconds": null,
+    "original_collection_tokens": null,
+    "provider_contacted": false,
+    "replay_provider_cost_usd": 0
+  },
+  "uncertainty": {
+    "intervals": null,
+    "p_values": null,
+    "reason": "Six related authored situations around one proposition are not independent task clusters."
+  }
+}
