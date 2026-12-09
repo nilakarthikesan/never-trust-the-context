@@ -2,6 +2,8 @@
 
 Sections 1–4 were approved by Nila. Vijay's scientific review is pending.
 Section 5's measurement design and implementation were completed at Nila's request.
+Sections 6–7 now specify execution, review gates and next-step decisions. Scientific
+approval and the full live development pilot remain pending.
 These are scripted development artifacts, not model results.
 
 ## Section 1
@@ -211,8 +213,56 @@ uncertainty estimates need independent base tasks and clustering at that level.
 No effect-size threshold or success claim is chosen after inspecting model results;
 Section 6 and Vijay's review must determine expansion and stopping criteria.
 
+## Sections 6–7: execution and scientific review
+
+Read [the execution/review protocol](../../../design/first-experiment-protocol.md).
+`config/first-experiment.json` fixes a candidate model, decoding, call limits,
+output limit, ordering, no-retry policy and accounting ceiling. The pinned
+October-pilot snapshot is deprecated; no silent model substitution is allowed.
+`config/first-experiment-review.json` deliberately retains the outstanding
+independent-review and Vijay-feedback gates with no invented approvals.
+`config/first-experiment-decisions.json` records the unanswered scientific
+questions and staged experiment-to-product roadmap.
+
+```sh
+python3 eval/collect_first_experiment.py plan --purpose smoke
+python3 eval/collect_first_experiment.py plan --purpose pilot
+```
+
+The smoke plans one post-withdrawal packet under each of the three conditions,
+three requests total. The full pilot plans 36 requests but is blocked until
+review is recorded against exact case/config hashes. After API access is
+restored, a fresh smoke can be attempted with:
+
+```sh
+python3 eval/collect_first_experiment.py run --purpose smoke --allow-network \
+  --output-dir /tmp/first-experiment-smoke-new
+```
+
+The real December 9 engineering smoke is preserved in
+`section-6/engineering-smoke-2026-12-09/`. It stopped after one request with HTTP
+429, `insufficient_quota` / `credit_balance_exhausted`. Zero model completions
+were produced. No success, error rate or whole-study accuracy is inferred.
+Usage was not returned, and no provider invoice is inferred from zero observed
+usage. The circuit stopped immediately without retries. Restore API credits
+before trying again into a fresh directory.
+
+The collector is tested with a fake transport that exercises all three model
+payloads and private grading without a provider call. It preserves provider
+errors, malformed/missing responses, request/payload/source hashes and resource
+records. Fake-transport success proves the integration logic, not live access or
+agent correctness. The dashboard displays this readiness state separately from
+the six scripted scoring profiles and does not launch requests itself.
+
+Section 7's rubric is repair engineering, repair materials, narrow/stop, examine
+a simple baseline effect, or expand after review. Completing a protocol does not
+complete the scientific review. General product scope remains downstream of a
+working, reviewed experiment.
+
 ## Verification
 
-`python3 -m unittest discover -s tests -v` passes 49 unittest checks; the separate
-`python3 tests/test_pdp.py` passes 15 existing policy checks. These 64 checks
-validate software and authored semantics, not agent performance.
+The historical Section 5 checkpoint passed 49 unittest checks plus 15 policy
+checks. These 64 checks validate software and authored semantics, not agent performance.
+With the dashboard and collector tests, 60 unittest checks plus 15 policy checks
+now pass: 75 total. All use fake transports or offline fixtures; the recorded
+provider failure is preserved separately.

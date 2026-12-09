@@ -1,0 +1,22 @@
+{
+  "status": "awaiting_scientific_review",
+  "reviewer": null,
+  "decision": null,
+  "questions": [
+    {"id": "thesis_fit", "question": "Does a fresh-session judgment pilot fit the thesis?", "answer": null},
+    {"id": "prior_work", "question": "Which verified prior artifacts and simple baselines are required?", "answer": null},
+    {"id": "case_validity", "question": "Are scopes, authority, wording and reference citations independently defensible?", "answer": null},
+    {"id": "comparisons", "question": "Do presentation and checklist comparisons isolate useful differences?", "answer": null},
+    {"id": "measurement", "question": "Do error categories capture unsupported judgments and valid-information loss?", "answer": null},
+    {"id": "expansion", "question": "What result and independent cases would justify expansion or a decision experiment?", "answer": null}
+  ],
+  "next_step": "Restore API credits for the engineering smoke; obtain scientific feedback before full collection.",
+  "product_roadmap": [
+    "Inspect and review existing artifacts",
+    "Verify model collection and private grading",
+    "Run independently reviewed development cases",
+    "Expand to independent tasks and separate action experiments",
+    "Connect case configuration, model execution, grading and inspection in the UI",
+    "Consider a broader product with distinct research and exploration claims"
+  ]
+}

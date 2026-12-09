@@ -16,7 +16,7 @@ The newer pilot distinguishes historical reports, current source endorsement,
 and admissible support after withdrawals or replacements. Six authored
 development pairs, three public request conditions, and strict offline replay
 exercise the grading machinery. Saved results are scripted NONLLM controls,
-not model findings. Scientific review and live collection remain pending.
+not model findings. Scientific review and full live collection remain pending. The execution protocol and collector now exist; the engineering smoke is blocked by exhausted API credits.
 
 Run `python3 dashboard/server.py` and open <http://127.0.0.1:8765> to inspect
 scenarios, saved measurements, requests, and a local review notebook.
@@ -68,3 +68,5 @@ The next experiments are live-model evaluation on CI-Work trajectories, matched 
 ## Research status
 
 This is an ongoing project. The broader claim—that a write-boundary policy can reduce disclosure and integrity failures while preserving task utility—remains a hypothesis to test on live models and held-out cases.
+
+The [execution and review protocol](design/first-experiment-protocol.md) distinguishes a three-call engineering smoke from the review-gated full development pilot. General workbench/product features remain later stages.

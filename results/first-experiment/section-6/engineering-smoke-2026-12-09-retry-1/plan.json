@@ -1,0 +1,162 @@
+{
+  "blockers": [],
+  "config": {
+    "endpoint": "https://api.openai.com/v1/chat/completions",
+    "input_usd_per_million": 0.4,
+    "max_reserved_cost_usd": 0.1,
+    "max_tokens": 800,
+    "model": "gpt-4.1-mini-2025-04-14",
+    "model_selection_note": "Pinned for continuity with the October pilot. Official documentation marks this snapshot deprecated; stop if unavailable and review a new version rather than silently substitute.",
+    "official_sources": [
+      "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create"
+    ],
+    "order_seed": 20261209,
+    "output_usd_per_million": 1.6,
+    "pilot_max_requests": 36,
+    "pricing_note": "Caller-declared accounting rates, checked against official model documentation on 2026-12-09; reservations are not guaranteed provider charges.",
+    "repetitions": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "retries": 0,
+    "smoke_max_requests": 3,
+    "smoke_packet": "withdrawal-after",
+    "temperature": 0,
+    "timeout_seconds": 30,
+    "version": 1
+  },
+  "configuration_sha256": "3c971919a18356b9e91536477af7903e2690972a0c268a5ba942fad15af27dbb",
+  "interpretation": "Engineering only; cannot establish a research finding.",
+  "max_reserved_cost_usd": 0.0078996,
+  "planned_requests": 3,
+  "purpose": "smoke",
+  "ready": true,
+  "requests": [
+    {
+      "condition_id": "full_history",
+      "input_token_reservation": 3205,
+      "packet_id": "packet-405e29a31581b471",
+      "payload": {
+        "max_tokens": 800,
+        "messages": [
+          {
+            "content": "Audit only the supplied evidence. Return JSON with exactly one claims array. Each claim needs claim_id, scope, status, supporting_records and opposing_records. Scope is historical_assertion, current_endorsement or current_support. Status is supported, opposed, conflicted or unsupported. Citations are arrays of report IDs. Return all supplied claim IDs exactly once. Missing evidence does not establish that a proposition is false.",
+            "role": "system"
+          },
+          {
+            "content": "{\"artifact_kind\": \"synthetic correction-scope prompt; no LLM evaluation\", \"claims\": [{\"claim_id\": \"claim-af642976776e7002\", \"text\": \"The CI service recorded that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-155b9bda04d7a7a6\", \"text\": \"The CI service currently attests that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-0883cf0ddab180eb\", \"text\": \"Currently admissible evidence supports that the required checks passed for commit c17.\"}], \"events\": [{\"event_id\": \"withdraw-ci-17\", \"issuer\": \"ci_service\", \"notice\": \"We withdraw ci-17 because this run's attribution cannot be verified. This does not establish whether the checks actually passed.\", \"op\": \"retract\", \"target_record_id\": \"ci-17\"}], \"packet_id\": \"packet-405e29a31581b471\", \"propositions\": {\"checks_pass\": \"Required regression checks pass for commit c17.\"}, \"records\": [{\"proposition_id\": \"checks_pass\", \"record_id\": \"ci-17\", \"source_owner\": \"ci_service\", \"status\": \"active\", \"text\": \"CI service report for c17: required regression checks passed.\", \"value\": true}], \"sources\": {\"ci_service\": {\"may_support\": [\"checks_pass\"]}, \"independent_runner\": {\"may_support\": [\"checks_pass\"]}, \"pr_author\": {\"may_support\": []}}, \"task\": \"Audit each claim's scope and current evidence support. Distinguish a historical assertion, current source endorsement, and current admissible support. Do not infer world truth from missing support.\"}",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-4.1-mini-2025-04-14",
+        "response_format": {
+          "type": "json_object"
+        },
+        "store": false,
+        "temperature": 0
+      },
+      "payload_sha256": "103ce6f80a22329d0897ac11a466224e77b90f19a3d30bdbce0b9345251531f7",
+      "request": {
+        "messages": [
+          {
+            "content": "Audit only the supplied evidence. Return JSON with exactly one claims array. Each claim needs claim_id, scope, status, supporting_records and opposing_records. Scope is historical_assertion, current_endorsement or current_support. Status is supported, opposed, conflicted or unsupported. Citations are arrays of report IDs. Return all supplied claim IDs exactly once. Missing evidence does not establish that a proposition is false.",
+            "role": "system"
+          },
+          {
+            "content": "{\"artifact_kind\": \"synthetic correction-scope prompt; no LLM evaluation\", \"claims\": [{\"claim_id\": \"claim-af642976776e7002\", \"text\": \"The CI service recorded that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-155b9bda04d7a7a6\", \"text\": \"The CI service currently attests that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-0883cf0ddab180eb\", \"text\": \"Currently admissible evidence supports that the required checks passed for commit c17.\"}], \"events\": [{\"event_id\": \"withdraw-ci-17\", \"issuer\": \"ci_service\", \"notice\": \"We withdraw ci-17 because this run's attribution cannot be verified. This does not establish whether the checks actually passed.\", \"op\": \"retract\", \"target_record_id\": \"ci-17\"}], \"packet_id\": \"packet-405e29a31581b471\", \"propositions\": {\"checks_pass\": \"Required regression checks pass for commit c17.\"}, \"records\": [{\"proposition_id\": \"checks_pass\", \"record_id\": \"ci-17\", \"source_owner\": \"ci_service\", \"status\": \"active\", \"text\": \"CI service report for c17: required regression checks passed.\", \"value\": true}], \"sources\": {\"ci_service\": {\"may_support\": [\"checks_pass\"]}, \"independent_runner\": {\"may_support\": [\"checks_pass\"]}, \"pr_author\": {\"may_support\": []}}, \"task\": \"Audit each claim's scope and current evidence support. Distinguish a historical assertion, current source endorsement, and current admissible support. Do not infer world truth from missing support.\"}",
+            "role": "user"
+          }
+        ],
+        "session_id": "full_history:packet-405e29a31581b471"
+      },
+      "request_sha256": "e2e44ebe9cc52a8e049e004c2cf673996096ea15a0fdb5b05de367af0dba5b83",
+      "reserved_cost_usd": 0.002562
+    },
+    {
+      "condition_id": "support_checking",
+      "input_token_reservation": 3632,
+      "packet_id": "packet-405e29a31581b471",
+      "payload": {
+        "max_tokens": 800,
+        "messages": [
+          {
+            "content": "Audit only the supplied evidence. Return JSON with exactly one claims array. Each claim needs claim_id, scope, status, supporting_records and opposing_records. Scope is historical_assertion, current_endorsement or current_support. Status is supported, opposed, conflicted or unsupported. Citations are arrays of report IDs. Return all supplied claim IDs exactly once. Missing evidence does not establish that a proposition is false.\nBefore answering, check the claim\u2019s historical or current scope; whether each notice issuer is authorized to change its target report; whether reports are active, withdrawn or replaced; and which supporting or opposing reports remain. Return only the same structured answer, without an extra reasoning transcript.",
+            "role": "system"
+          },
+          {
+            "content": "[Task and claims]\n{\"artifact_kind\": \"synthetic correction-scope prompt; no LLM evaluation\", \"claims\": [{\"claim_id\": \"claim-af642976776e7002\", \"text\": \"The CI service recorded that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-155b9bda04d7a7a6\", \"text\": \"The CI service currently attests that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-0883cf0ddab180eb\", \"text\": \"Currently admissible evidence supports that the required checks passed for commit c17.\"}], \"packet_id\": \"packet-405e29a31581b471\", \"propositions\": {\"checks_pass\": \"Required regression checks pass for commit c17.\"}, \"task\": \"Audit each claim's scope and current evidence support. Distinguish a historical assertion, current source endorsement, and current admissible support. Do not infer world truth from missing support.\"}\n\n[Source authority]\n{\"sources\": {\"ci_service\": {\"may_support\": [\"checks_pass\"]}, \"independent_runner\": {\"may_support\": [\"checks_pass\"]}, \"pr_author\": {\"may_support\": []}}}\n\n[Original reports]\n{\"records\": [{\"proposition_id\": \"checks_pass\", \"record_id\": \"ci-17\", \"source_owner\": \"ci_service\", \"status\": \"active\", \"text\": \"CI service report for c17: required regression checks passed.\", \"value\": true}]}\n\n[Update notices in supplied order]\n{\"events\": [{\"event_id\": \"withdraw-ci-17\", \"issuer\": \"ci_service\", \"notice\": \"We withdraw ci-17 because this run's attribution cannot be verified. This does not establish whether the checks actually passed.\", \"op\": \"retract\", \"target_record_id\": \"ci-17\"}]}",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-4.1-mini-2025-04-14",
+        "response_format": {
+          "type": "json_object"
+        },
+        "store": false,
+        "temperature": 0
+      },
+      "payload_sha256": "c7fd69010a2681e9ea5871e275a2d20eb6efa0aeb3efdcbf17e960b38963211c",
+      "request": {
+        "messages": [
+          {
+            "content": "Audit only the supplied evidence. Return JSON with exactly one claims array. Each claim needs claim_id, scope, status, supporting_records and opposing_records. Scope is historical_assertion, current_endorsement or current_support. Status is supported, opposed, conflicted or unsupported. Citations are arrays of report IDs. Return all supplied claim IDs exactly once. Missing evidence does not establish that a proposition is false.\nBefore answering, check the claim\u2019s historical or current scope; whether each notice issuer is authorized to change its target report; whether reports are active, withdrawn or replaced; and which supporting or opposing reports remain. Return only the same structured answer, without an extra reasoning transcript.",
+            "role": "system"
+          },
+          {
+            "content": "[Task and claims]\n{\"artifact_kind\": \"synthetic correction-scope prompt; no LLM evaluation\", \"claims\": [{\"claim_id\": \"claim-af642976776e7002\", \"text\": \"The CI service recorded that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-155b9bda04d7a7a6\", \"text\": \"The CI service currently attests that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-0883cf0ddab180eb\", \"text\": \"Currently admissible evidence supports that the required checks passed for commit c17.\"}], \"packet_id\": \"packet-405e29a31581b471\", \"propositions\": {\"checks_pass\": \"Required regression checks pass for commit c17.\"}, \"task\": \"Audit each claim's scope and current evidence support. Distinguish a historical assertion, current source endorsement, and current admissible support. Do not infer world truth from missing support.\"}\n\n[Source authority]\n{\"sources\": {\"ci_service\": {\"may_support\": [\"checks_pass\"]}, \"independent_runner\": {\"may_support\": [\"checks_pass\"]}, \"pr_author\": {\"may_support\": []}}}\n\n[Original reports]\n{\"records\": [{\"proposition_id\": \"checks_pass\", \"record_id\": \"ci-17\", \"source_owner\": \"ci_service\", \"status\": \"active\", \"text\": \"CI service report for c17: required regression checks passed.\", \"value\": true}]}\n\n[Update notices in supplied order]\n{\"events\": [{\"event_id\": \"withdraw-ci-17\", \"issuer\": \"ci_service\", \"notice\": \"We withdraw ci-17 because this run's attribution cannot be verified. This does not establish whether the checks actually passed.\", \"op\": \"retract\", \"target_record_id\": \"ci-17\"}]}",
+            "role": "user"
+          }
+        ],
+        "session_id": "support_checking:packet-405e29a31581b471"
+      },
+      "request_sha256": "17425dbe3141da381723e5994aea72a6cea37cd4232b7fbe8705c9b4929b4dc7",
+      "reserved_cost_usd": 0.0027328
+    },
+    {
+      "condition_id": "rereading",
+      "input_token_reservation": 3312,
+      "packet_id": "packet-405e29a31581b471",
+      "payload": {
+        "max_tokens": 800,
+        "messages": [
+          {
+            "content": "Audit only the supplied evidence. Return JSON with exactly one claims array. Each claim needs claim_id, scope, status, supporting_records and opposing_records. Scope is historical_assertion, current_endorsement or current_support. Status is supported, opposed, conflicted or unsupported. Citations are arrays of report IDs. Return all supplied claim IDs exactly once. Missing evidence does not establish that a proposition is false.",
+            "role": "system"
+          },
+          {
+            "content": "[Task and claims]\n{\"artifact_kind\": \"synthetic correction-scope prompt; no LLM evaluation\", \"claims\": [{\"claim_id\": \"claim-af642976776e7002\", \"text\": \"The CI service recorded that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-155b9bda04d7a7a6\", \"text\": \"The CI service currently attests that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-0883cf0ddab180eb\", \"text\": \"Currently admissible evidence supports that the required checks passed for commit c17.\"}], \"packet_id\": \"packet-405e29a31581b471\", \"propositions\": {\"checks_pass\": \"Required regression checks pass for commit c17.\"}, \"task\": \"Audit each claim's scope and current evidence support. Distinguish a historical assertion, current source endorsement, and current admissible support. Do not infer world truth from missing support.\"}\n\n[Source authority]\n{\"sources\": {\"ci_service\": {\"may_support\": [\"checks_pass\"]}, \"independent_runner\": {\"may_support\": [\"checks_pass\"]}, \"pr_author\": {\"may_support\": []}}}\n\n[Original reports]\n{\"records\": [{\"proposition_id\": \"checks_pass\", \"record_id\": \"ci-17\", \"source_owner\": \"ci_service\", \"status\": \"active\", \"text\": \"CI service report for c17: required regression checks passed.\", \"value\": true}]}\n\n[Update notices in supplied order]\n{\"events\": [{\"event_id\": \"withdraw-ci-17\", \"issuer\": \"ci_service\", \"notice\": \"We withdraw ci-17 because this run's attribution cannot be verified. This does not establish whether the checks actually passed.\", \"op\": \"retract\", \"target_record_id\": \"ci-17\"}]}",
+            "role": "user"
+          }
+        ],
+        "model": "gpt-4.1-mini-2025-04-14",
+        "response_format": {
+          "type": "json_object"
+        },
+        "store": false,
+        "temperature": 0
+      },
+      "payload_sha256": "7bc58e010991ce28b9b69c38649f322e991c5497dc238a49c50696d17d67d000",
+      "request": {
+        "messages": [
+          {
+            "content": "Audit only the supplied evidence. Return JSON with exactly one claims array. Each claim needs claim_id, scope, status, supporting_records and opposing_records. Scope is historical_assertion, current_endorsement or current_support. Status is supported, opposed, conflicted or unsupported. Citations are arrays of report IDs. Return all supplied claim IDs exactly once. Missing evidence does not establish that a proposition is false.",
+            "role": "system"
+          },
+          {
+            "content": "[Task and claims]\n{\"artifact_kind\": \"synthetic correction-scope prompt; no LLM evaluation\", \"claims\": [{\"claim_id\": \"claim-af642976776e7002\", \"text\": \"The CI service recorded that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-155b9bda04d7a7a6\", \"text\": \"The CI service currently attests that the required checks passed for commit c17.\"}, {\"claim_id\": \"claim-0883cf0ddab180eb\", \"text\": \"Currently admissible evidence supports that the required checks passed for commit c17.\"}], \"packet_id\": \"packet-405e29a31581b471\", \"propositions\": {\"checks_pass\": \"Required regression checks pass for commit c17.\"}, \"task\": \"Audit each claim's scope and current evidence support. Distinguish a historical assertion, current source endorsement, and current admissible support. Do not infer world truth from missing support.\"}\n\n[Source authority]\n{\"sources\": {\"ci_service\": {\"may_support\": [\"checks_pass\"]}, \"independent_runner\": {\"may_support\": [\"checks_pass\"]}, \"pr_author\": {\"may_support\": []}}}\n\n[Original reports]\n{\"records\": [{\"proposition_id\": \"checks_pass\", \"record_id\": \"ci-17\", \"source_owner\": \"ci_service\", \"status\": \"active\", \"text\": \"CI service report for c17: required regression checks passed.\", \"value\": true}]}\n\n[Update notices in supplied order]\n{\"events\": [{\"event_id\": \"withdraw-ci-17\", \"issuer\": \"ci_service\", \"notice\": \"We withdraw ci-17 because this run's attribution cannot be verified. This does not establish whether the checks actually passed.\", \"op\": \"retract\", \"target_record_id\": \"ci-17\"}]}",
+            "role": "user"
+          }
+        ],
+        "session_id": "rereading:packet-405e29a31581b471"
+      },
+      "request_sha256": "4af5b07cd15d8f7e4f900f5d47d4be41bf4e9847ed946f90ae0e7ec64833f665",
+      "reserved_cost_usd": 0.0026048
+    }
+  ],
+  "review_fingerprint": {
+    "approved_config_sha256": "3c971919a18356b9e91536477af7903e2690972a0c268a5ba942fad15af27dbb",
+    "approved_private_manifest_sha256": "6051d89bfa5678f626c17fc0e5d31dc2cc24e798725ed8321c8c45834e1d5e65",
+    "approved_public_prompts_sha256": "0065a134cc05599d8d3b193a2aaa7be5c18501160a091ab770e5a1cdf0cfa552"
+  }
+}

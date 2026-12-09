@@ -32,7 +32,7 @@ validation confirms that the software preserves missing observations and detects
 deliberately injected errors; it establishes no model behavior or method
 advantage. The current experiment is judgment-only and uses one shared
 development proposition. Independent case review, verified prior-work
-comparison, model configuration, live collection, and decision experiments are
+comparison, successful live collection, and decision experiments are
 required before making empirical or publication-level claims.
 \end{abstract}
 
@@ -149,9 +149,8 @@ assigns scores separately from request construction. Requests and imported
 responses carry condition and content hashes; this verifies consistency, not
 which model generated a response.
 
-\pending{Model snapshot, decoding settings, budgets, repetitions, collection order,
-failure handling, and expansion/stopping criteria remain to be fixed in the
-execution protocol before live collection. No API calls are authorized by this draft.}
+Candidate settings and collection gates are specified below. They remain
+subject to scientific review before the full development pilot.
 
 \section{Measurements and descriptive analysis}
 Joint correctness requires scope, status, and both citation sets to match. We
@@ -175,7 +174,8 @@ For each metric report numerator, expected opportunities, assessable observation
 and unassessed observations. Withhold all rates when that condition is
 incomplete. A malformed packet leaves its claims unassessed, not correct or
 error-free. Schema-incompatible refusals remain invalid responses; the current
-replay has no provider-specific refusal classifier.
+replay preserves provider refusals as unassessed observations; the collector also
+records provider-specific refusal signals.
 
 Retain before/after transitions for each situation and scope, and compare matched
 packet/claim judgments across conditions. Report improvements, regressions,
@@ -213,6 +213,48 @@ These 64 checks establish software consistency within the authored semantics,
 not scientific validity, robustness, or an empirical advantage. No successful
 live model run or action experiment has been collected in this pilot.
 
+\section{Execution protocol and engineering readiness}
+The collector separates a three-request engineering smoke (one post-withdrawal
+packet under A/B/C) from the 36-request development pilot. The smoke tests
+transport, configured model identity, complete response schemas, usage records,
+raw-trace preservation and private grading. A valid but incorrect judgment is
+still an inspectable model response, not an engineering failure.
+
+The candidate configuration pins \texttt{gpt-4.1-mini-2025-04-14}, temperature 0,
+JSON-object output, 800 maximum output tokens, a 30-second timeout, no retries,
+one repetition and shuffle seed 20261209. The official model documentation marks
+the snapshot deprecated; unavailability stops collection rather than triggering
+silent substitution. A replacement requires a new reviewed configuration.
+\href{https://developers.openai.com/api/docs/models/gpt-4.1-mini}{Official model documentation}
+and the API reference are recorded in the configuration.
+
+Declared accounting rates are \$0.40 per million input tokens and \$1.60 per
+million output tokens. A \$0.10 reservation ceiling covers the candidate run;
+the smoke reserves approximately \$0.008. Input reservations use payload bytes
+plus a margin rather than measured tokens. These are accounting limits, not a
+guarantee about provider billing. Actual usage and missing usage remain distinct.
+
+Collection stops at the first provider error, timeout, refusal, truncation,
+malformed output, model mismatch, missing usage or reservation exhaustion.
+Each run uses a fresh directory and saves payloads, request hashes, raw responses,
+latency, usage where available, failures, private grades and file/source hashes.
+Authorization headers and API keys are excluded. Unattempted requests stay
+missing, and incomplete conditions receive no whole-study accuracy.
+
+On December 9, 2026, the first real smoke request returned HTTP 429,
+\texttt{insufficient\_quota}, code \texttt{credit\_balance\_exhausted}.
+No model answer or usage was returned. The collector stopped without retrying.
+This is an access blocker, not a model error, successful live integration or
+support for the thesis. The saved failure is retained separately from scripted
+controls. Eight fake-transport tests exercise integration logic; 60 unit tests
+and 15 existing policy checks pass in total. Successful live integration is
+still unproven.
+
+Full development collection requires independent case review and Vijay's
+feedback, with reviewer identity and approved public-input, private-answer-key
+and configuration hashes. Those fields remain unset. Browser-local review
+checkboxes do not satisfy this gate.
+
 \section{Decision experiments and falsification gates}
 To test consequences, a later sandbox must expose bounded verification and mock
 approval/decline tools, state evidence prerequisites, and log evidence actually
@@ -243,9 +285,21 @@ verified bibliography entries. No first-of-its-kind claim is made.}
 For discussion with Vijay, prioritize whether the thesis and comparisons fit,
 whether independent realistic cases can be graded reliably, which existing
 method is the strongest simple baseline, and what minimum live result would
-justify further study. Execution settings and the feedback/next-step decision
-remain unfinished protocol sections. Scientific review takes precedence over
-building additional infrastructure.
+justify further study. The review agenda and repair/narrow/expand rubric are now documented.
+Repair engineering if transport, parsing or records fail; repair and version
+materials if labels or wording are ambiguous. Narrow or stop if full history
+already succeeds or ordinary rereading resolves the issue. Investigate checklist
+gains as a simple baseline effect before proposing a mechanism. Expand only
+after construct and baseline review, with independent tasks and thresholds chosen
+before new collection. Reviewer answers and the next scientific decision remain
+unfilled; no feedback is invented on Vijay's behalf.
+
+The dashboard currently supports inspection and review. The roadmap first proves
+collection and grading, then conducts a reviewed pilot and independent tasks or
+separate action experiments. A later interface can connect case configuration,
+model execution, grading and inspection. General product features and custom
+materials follow those foundations; exploratory inputs do not automatically have
+validated reference labels.
 
 \section*{Reproducibility and document status}
 Implementation and saved development artifacts are maintained in the local

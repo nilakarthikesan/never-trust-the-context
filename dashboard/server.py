@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / 'eval'))
 from build_first_experiment_pairs import artifacts, build_pairs
 from correction_scope_demo import audit_packet
 from compare_first_experiment import request_records
+from collect_first_experiment import plan as collection_plan
 
 SCENARIOS = {
     'unchanged': ('Unchanged report', 'A control for unnecessary doubt.', 'A valid report remains available. The agent should preserve both the historical report and its current support.'),
@@ -56,10 +57,24 @@ def snapshot():
                 ('correct', 'incorrect', 'risk-injections', 'malformed', 'missing', 'empty')}
     readme = (ROOT / 'results/first-experiment/README.md').read_text()
     tests = re.search(r'These (\d+) checks', readme)
+    execution = collection_plan('pilot')
+    smoke_directory = ROOT / 'results/first-experiment/section-6/engineering-smoke-2026-12-09'
+    smoke = None
+    if (smoke_directory / 'summary.json').exists():
+        hashes = json.loads((smoke_directory / 'artifact-hashes.json').read_text())
+        for relative, expected in hashes.items():
+            target = (smoke_directory / relative).resolve()
+            if not target.is_relative_to(smoke_directory.resolve()) or hashlib.sha256(target.read_bytes()).hexdigest() != expected:
+                raise ValueError('Engineering smoke artifact integrity check failed')
+        smoke = json.loads((smoke_directory / 'summary.json').read_text())
     return {'generated_at': datetime.now(timezone.utc).isoformat(),
             'origin': 'Local authored development artifacts; scripted NONLLM demonstrations',
             'scenarios': scenarios, 'profiles': profiles,
             'requests': request_records(reference['public/prompts.jsonl']),
+            'execution': {'ready': execution['ready'], 'blockers': execution['blockers'],
+                          'config': execution['config'], 'planned_requests': execution['planned_requests'],
+                          'smoke': smoke,
+                          'decisions': json.loads((ROOT/'config/first-experiment-decisions.json').read_text())},
             'recorded_software_checks': int(tests.group(1)) if tests else None,
             'source': 'results/first-experiment/section-5; eval/build_first_experiment_pairs.py',
             'docs': {

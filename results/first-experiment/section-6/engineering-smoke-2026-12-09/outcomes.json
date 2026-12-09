@@ -1,0 +1,13 @@
+[
+  {
+    "attempt": 1,
+    "condition_id": "full_history",
+    "http_status": 429,
+    "latency_seconds": 1.242968292,
+    "outcome": "provider_error",
+    "packet_id": "packet-405e29a31581b471",
+    "payload_sha256": "103ce6f80a22329d0897ac11a466224e77b90f19a3d30bdbce0b9345251531f7",
+    "request_sha256": "e2e44ebe9cc52a8e049e004c2cf673996096ea15a0fdb5b05de367af0dba5b83",
+    "timestamp": "2026-12-09T05:12:30.757909+00:00"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "model": "gpt-4.1-mini-2025-04-14",
+  "model_selection_note": "Pinned for continuity with the October pilot. Official documentation marks this snapshot deprecated; stop if unavailable and review a new version rather than silently substitute.",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "temperature": 0,
+  "max_tokens": 800,
+  "response_format": {"type": "json_object"},
+  "timeout_seconds": 30,
+  "retries": 0,
+  "order_seed": 20261209,
+  "repetitions": 1,
+  "smoke_packet": "withdrawal-after",
+  "smoke_max_requests": 3,
+  "pilot_max_requests": 36,
+  "max_reserved_cost_usd": 0.1,
+  "input_usd_per_million": 0.4,
+  "output_usd_per_million": 1.6,
+  "pricing_note": "Caller-declared accounting rates, checked against official model documentation on 2026-12-09; reservations are not guaranteed provider charges.",
+  "official_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+    "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create"
+  ]
+}

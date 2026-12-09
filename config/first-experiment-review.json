@@ -1,0 +1,9 @@
+{
+  "independent_case_review": false,
+  "vijay_feedback_recorded": false,
+  "reviewer": "",
+  "review_notes": "Pending. Completing the software or local dashboard review marks does not satisfy this gate.",
+  "approved_public_prompts_sha256": "",
+  "approved_private_manifest_sha256": "",
+  "approved_config_sha256": ""
+}
